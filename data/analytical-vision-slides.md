@@ -163,29 +163,23 @@ The mini matrix appears on slides 2-6 as a compact navigation reference. Define 
 
 ### Context
 
-Analytics as an accelerator for the Quantexa 3.0 initiatives (reduced TCO, time to value, specialist skill set). Additionally there are analytical approaches which can provide alternative development approaches to manually encoding logic. Example functionality currently being discussed includes the following:
+Analytics as an accelerator for Quantexa 3.0 initiatives (reduced TCO, faster time to value, fewer specialist skills required). Additionally, R&D cycles can be accelerated through models rather than code. Example functionality available or planned:
 
-### Card: Automated Development [tip: AI rather than analtyics]
-- AI based ETL generation 
+### Card: Automated Development [tip: AI-assisted rather than pure analytics]
+- AI-based ETL generation
 - Schema inference improving efficiency and quality
 
-### Card: Quality Measurement 
+### Card: Quality Measurement
 - Objective measurement of feature quality to prioritise effort based on impact
-- Monitor performance to prove ongoing efficacy, identify issues early and ease governance challenges. 
+- Performance monitoring to prove ongoing efficacy, identify issues early, and ease governance
 
 ### Card: Models to Replace Code
-- Single/few shot models define deterministic logic based on data examples rather than exhaustive code, e.g. advanced parsers
-
-### Card: Proven analtyical features
-- Propriotary analytical patterns where Quantexa have USP
-- Scoring paterns such as Graph anomaly detection
+- Single/few-shot models define deterministic logic from data examples rather than exhaustive code (e.g., advanced parsers)
 
 ### Card: Iterative Development and Tuning
 - Rapid feedback cycles enabling faster convergence
 - Temporal data for more robust and accurate measurement
 - A/B testing for confident configuration choices
-
-
 
 ================================================================================
 ## SLIDE 3: prod-create
@@ -196,6 +190,10 @@ Analytics as an accelerator for the Quantexa 3.0 initiatives (reduced TCO, time 
 - **Description:** Transform raw data into actionable intelligence at scale
 - **Layout:** 2 columns
 - **Mini Matrix:** prod-create [active]
+
+### Context
+These are the production features where analytics increases the value of the platform. It includes all predefined Quantexa analytical IP. 
+
 
 ### Card: Data Ingestion
 - Text-to-networks transformation
@@ -217,6 +215,9 @@ Analytics as an accelerator for the Quantexa 3.0 initiatives (reduced TCO, time 
 - Feature generation
 - Behavioral pattern detection (anomaly etc)
 
+
+ 
+
 ================================================================================
 ## SLIDE 4: dev-use-workflow
 ================================================================================
@@ -227,7 +228,7 @@ Analytics as an accelerator for the Quantexa 3.0 initiatives (reduced TCO, time 
 - **Layout:** 3 columns
 - **Mini Matrix:** dev-use-workflow [active]
 
-Serve all users from business users configuring predesigned logic, to Data Scientists with wider range of capabilties. 
+Serve all users from business users configuring predesigned logic, to Data Scientists with wider range of capabilities.
 
 ### Card: Discovery
 - Identify relevant context
@@ -235,8 +236,8 @@ Serve all users from business users configuring predesigned logic, to Data Scien
 - Rapid prototyping against real data
 
 ### Card: Develop
-- Tune out of the box decision logic
-- Agile development and tuning of rules, models and desision flows
+- Tune out-of-the-box decision logic
+- Agile development and tuning of rules, models and decision flows
 - Accessible tools, Python, notebooks, ML frameworks
 
 ### Card: Evaluate & Document
@@ -263,7 +264,7 @@ Next: [What We Provide →](#dev-use-capabilities)
 - What-if analysis and backtesting
 
 ### Card: Security & Access
-- IT-managed 'good enough' security [tip: Pragmatic security provides less capabilities than dynamic but overcomes the open door approach]
+- IT-managed 'good enough' security [tip: Pragmatic security provides fewer capabilities than dynamic but overcomes the open door approach]
 - Masking / censorship capabilities (PII)
 - Role-based access to sensitive data
 
@@ -277,8 +278,8 @@ Next: [What We Provide →](#dev-use-capabilities)
 - Proprietary tools where USP exists, e.g. Graph tooling, sampling strategies
 - Model Monitoring, capture of decision strategy decisions
 
-### Card: All users
-- Accessible tools provide proven analytics capabilities to wider user base 
+### Card: All Users
+- Accessible tools provide proven analytics capabilities to wider user base
 - Interfaces provide Quantexa Context to 3rd party AI
 
 ================================================================================
@@ -336,7 +337,7 @@ Reduced barriers for customer-led AI solutions
 
 
 ================================================================================
-## SLIDE 7: status and next steps
+## SLIDE 8: status and next steps
 ================================================================================
 
 - **Section Tag:** Summary
