@@ -102,8 +102,8 @@ Follow these rules exactly when generating HTML from this document:
 | matrix | Overview |
 | dev-create | Dev: Create |
 | prod-create | Prod: Create |
-| dev-use-workflow | DS Workflow |
-| dev-use-capabilities | DS Capabilities |
+| dev-use-workflow | Dev: Use I |
+| dev-use-capabilities | Dev: Use II |
 | prod-use | Prod: Use |
 | benefits | Benefits |
 | status | Roadmap |
