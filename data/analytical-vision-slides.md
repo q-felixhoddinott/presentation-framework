@@ -78,6 +78,12 @@ Follow these rules exactly when generating HTML from this document:
   3. Commit both markdown and HTML changes together
   4. Push to remote
 
+### Proofreading
+- When regenerating, automatically fix typos and basic wording improvements in the markdown (e.g., spelling errors, missing words, awkward phrasing)
+- Apply these fixes directly without asking for confirmation
+- For significant content changes (new ideas, restructuring, removing content), query the user before making changes
+- Update the markdown file with fixes before generating HTML
+
 ---
 
 ## Metadata
@@ -100,7 +106,7 @@ Follow these rules exactly when generating HTML from this document:
 | dev-use-capabilities | DS Capabilities |
 | prod-use | Prod: Use |
 | benefits | Benefits |
-| status | Status |
+| status | Roadmap |
 
 
 ================================================================================
@@ -292,24 +298,31 @@ Introduce a development area which allows our customers to prototype, evaluate a
 
 - **Section Tag:** Production × Use Context
 - **Title:** Decide & Act
-- **Description:** Execute decisions with confidence and operational reliability
-- **Layout:** 3 columns
+- **Description:** Execute decisions with confidence at scale
+- **Layout:** 2 columns
 - **Mini Matrix:** prod-use [active]
 
-### Card: Deployment
-- Promote to production with confidence
-- CI/CD pipelines and scheduling
-- Zero-downtime releases
+### Context
+Production is where decision logic is operationalized at scale. Analytics ensures timely decision-making, captures decision traces for governance and learning, and monitors ongoing effectiveness to trigger retraining when needed.
 
-### Card: Monitor & Feedback
-- Track data freshness and pipeline health
-- Model drift detection and alerting
-- Usage metrics and business impact
+### Card: Decision Execution
+- Run decision logic at scale (batch and real-time)
+- Scoring against live contextual data
 
-### Card: Maintenance & Iteration
-- Performance tuning and optimization
-- Schema evolution handling
-- Continuous improvement from feedback
+### Card: Decision Tracing
+- Capture decision points, rationale, and contributing factors
+- Audit trail for governance and explainability
+- Outcome linkage for feedback loops
+
+### Card: Model Monitoring
+- Drift detection across features and predictions
+- Accuracy degradation tracking and alerting
+- Identify retraining requirements before impact
+
+### Card: Continuous Improvement
+- Outcome-driven model refinement
+- Automated retraining triggers
+- A/B testing in production
 
 
 ================================================================================
@@ -320,14 +333,17 @@ Introduce a development area which allows our customers to prototype, evaluate a
 - **Title:** Current status and next steps
 - **Description:** Existing and planned functionality
 
+### Context
+There is incomplete inclusion of this functionality in existing roadmap.  
+
 ### Matrix
 
 | Row | Column | Title | Summary | Status | Links To |
 |-----|--------|-------|---------|--------|----------|
-| Development | Create Context | Configure & Build | Key focus for Q3, analyics to support | amber | dev-create |
-| Development | Use Context | Discover & Develop | Complex newer functionality required wiht incomplete roadmap support (aligns well with data products) | red | dev-use |
+| Development | Create Context | Configure & Build | Key focus for Q3, need to expand analytical functionality to support | amber | dev-create |
+| Development | Use Context | Discover & Develop | Complex new functionality is required which has incomplete roadmap support (but aligns well to data products) | red | dev-use |
 | Production | Create Context | Enrich & Connect | Well covered by existing roadmap | green | prod-create |
-| Production | Use Context | Decide, Act & Measure | Reliable Incomplete but ongoing focus for areas such as detpacks | amber | prod-use |
+| Production | Use Context | Decide, Act & Measure | Incomplete but ongoing focus for areas such as detection packs | amber | prod-use |
 
 
 ================================================================================
@@ -336,49 +352,26 @@ Introduce a development area which allows our customers to prototype, evaluate a
 
 - **Section Tag:** Value Proposition
 - **Title:** Strategic Benefits
-- **Description:** Delivering measurable impact across the organization
+- **Description:** Analytics-driven uplift across the platform
 - **Layout:** 3 columns grid
 
-### Benefit: Reduced TCO
-Efficient development reduces total cost of ownership
+### Benefit: Validated Decisions
+Test and prove decision strategies against historical data before deployment
 
-### Benefit: Faster Time to Value
-Agile development with rapid iteration cycles
+### Benefit: Data Scientist Empowerment
+Native Python/ML tooling turns DS teams into advocates, not detractors
 
-### Benefit: Data Scientist Adoption
-Native tooling turns DS teams into advocates
+### Benefit: Higher Quality Solutions
+Population-level what-if analysis enables more effective tuning and stronger outcomes
 
-### Benefit: Future-Proof Architecture
-Ready for AI-driven development approaches
+### Benefit: Enterprise Confidence
+Validated, documented logic enables efficient governance and faster deployment of enterprise-ready AI
 
-### Benefit: Competitive Positioning
-Strong analytics layer versus ML-first platforms
+### Benefit: Customer-Led AI
+Lower barriers for customers to build their own AI solutions on Quantexa context
 
-### Benefit: Customer Empowerment
-Reduced barriers for customer-led AI solutions
-
-<!--
-================================================================================
-## SLIDE 7: vision
-================================================================================
-
-- **Section Tag:** Summary
-- **Title:** The Vision in Action
-- **Description:** Analytics woven throughout the Quantexa platform
-
-### Vision Pillars
-
-| Pillar | Description |
-|--------|-------------|
-| Visibility | Understand what's happening and why |
-| Control | Configure behavior with precision |
-| Confidence | Validate decisions before deployment |
-| Agility | Adapt quickly to changing requirements |
-
-### Closing Statement
-
-Better context leads to better decisions, which generate better data, enabling even richer context — a virtuous cycle of continuous improvement.
--->
+### Benefit: Point Solution Platform
+Foundation for repeatable analytical applications (AML Optimization, Shell Risk, Credit Risk)
 
 ================================================================================
 ================================================================================
@@ -453,7 +446,7 @@ Do not modify this section unless changing the visual design.
 - **Status Colors:** Applied as left border (4px solid) on each cell
   - `green`: Teal (#1AE2BF) - production ready
   - `amber`: Amber (#FFC000) - in progress
-  - `red`: Status Red (#E85A5A) - planned/early stage
+  - `red`: Status Red (#E85A5A) - scoping/needs roadmap
 - **Status Indicator:** Small colored dot (8px) next to cell title, matching border color
 - **Cell Background:** Subtle tint of status color at 8% opacity
 

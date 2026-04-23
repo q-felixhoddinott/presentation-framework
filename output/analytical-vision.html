@@ -420,46 +420,30 @@
         }
 
         /* Status Matrix Cells */
-        .matrix-cell.status-green {
-            border-left: 4px solid var(--teal);
-            background: rgba(26, 226, 191, 0.08);
-        }
-        .matrix-cell.status-green h3::before {
-            content: '';
+        .matrix-cell .status-badge {
             display: inline-block;
-            width: 8px;
-            height: 8px;
+            font-size: 10px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 4px 10px;
+            border-radius: 4px;
+            margin-bottom: 12px;
+        }
+
+        .status-badge.green {
             background: var(--teal);
-            border-radius: 50%;
-            margin-right: 8px;
+            color: var(--deep-purple);
         }
 
-        .matrix-cell.status-amber {
-            border-left: 4px solid var(--amber);
-            background: rgba(255, 192, 0, 0.08);
-        }
-        .matrix-cell.status-amber h3::before {
-            content: '';
-            display: inline-block;
-            width: 8px;
-            height: 8px;
+        .status-badge.amber {
             background: var(--amber);
-            border-radius: 50%;
-            margin-right: 8px;
+            color: var(--deep-purple);
         }
 
-        .matrix-cell.status-red {
-            border-left: 4px solid var(--status-red);
-            background: rgba(232, 90, 90, 0.08);
-        }
-        .matrix-cell.status-red h3::before {
-            content: '';
-            display: inline-block;
-            width: 8px;
-            height: 8px;
+        .status-badge.red {
             background: var(--status-red);
-            border-radius: 50%;
-            margin-right: 8px;
+            color: var(--white);
         }
 
         /* Scroll Hint */
@@ -794,7 +778,7 @@
             <a href="#dev-use-workflow">DS Workflow</a>
             <a href="#dev-use-capabilities">DS Capabilities</a>
             <a href="#prod-use">Prod: Use</a>
-            <a href="#status">Status</a>
+            <a href="#status">Roadmap</a>
             <a href="#benefits">Benefits</a>
         </div>
     </nav>
@@ -807,7 +791,7 @@
         <a href="#dev-use-workflow" title="DS Workflow"></a>
         <a href="#dev-use-capabilities" title="DS Capabilities"></a>
         <a href="#prod-use" title="Prod: Use"></a>
-        <a href="#status" title="Status"></a>
+        <a href="#status" title="Roadmap"></a>
         <a href="#benefits" title="Benefits"></a>
     </div>
 
@@ -1124,33 +1108,45 @@
 
         <span class="section-tag">Production × Use Context</span>
         <h2>Decide & Act</h2>
-        <p class="description">Execute decisions with confidence and operational reliability</p>
+        <p class="description">Execute decisions with confidence at scale</p>
 
-        <div class="cards-grid cols-3">
+        <p class="context">
+            Production is where decision logic is operationalized at scale. Analytics ensures timely decision-making, captures decision traces for governance and learning, and monitors ongoing effectiveness to trigger retraining when needed.
+        </p>
+
+        <div class="cards-grid cols-2">
             <div class="card">
-                <h3>Deployment</h3>
+                <h3>Decision Execution</h3>
                 <ul>
-                    <li>Promote to production with confidence</li>
-                    <li>CI/CD pipelines and scheduling</li>
-                    <li>Zero-downtime releases</li>
+                    <li>Run decision logic at scale (batch and real-time)</li>
+                    <li>Scoring against live contextual data</li>
                 </ul>
             </div>
 
             <div class="card">
-                <h3>Monitor & Feedback</h3>
+                <h3>Decision Tracing</h3>
                 <ul>
-                    <li>Track data freshness and pipeline health</li>
-                    <li>Model drift detection and alerting</li>
-                    <li>Usage metrics and business impact</li>
+                    <li>Capture decision points, rationale, and contributing factors</li>
+                    <li>Audit trail for governance and explainability</li>
+                    <li>Outcome linkage for feedback loops</li>
                 </ul>
             </div>
 
             <div class="card">
-                <h3>Maintenance & Iteration</h3>
+                <h3>Model Monitoring</h3>
                 <ul>
-                    <li>Performance tuning and optimization</li>
-                    <li>Schema evolution handling</li>
-                    <li>Continuous improvement from feedback</li>
+                    <li>Drift detection across features and predictions</li>
+                    <li>Accuracy degradation tracking and alerting</li>
+                    <li>Identify retraining requirements before impact</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Continuous Improvement</h3>
+                <ul>
+                    <li>Outcome-driven model refinement</li>
+                    <li>Automated retraining triggers</li>
+                    <li>A/B testing in production</li>
                 </ul>
             </div>
         </div>
@@ -1169,23 +1165,27 @@
                 <div class="matrix-col-header">Use Context</div>
 
                 <div class="matrix-row-header">Development</div>
-                <a href="#dev-create" class="matrix-cell status-amber">
+                <a href="#dev-create" class="matrix-cell">
+                    <span class="status-badge amber">In Progress</span>
                     <h3>Configure & Build</h3>
-                    <p>Key focus for Q3, analytics to support</p>
+                    <p>Key focus for Q3, need to expand analytical functionality to support</p>
                 </a>
-                <a href="#dev-use-workflow" class="matrix-cell status-red">
+                <a href="#dev-use-workflow" class="matrix-cell">
+                    <span class="status-badge red">Scoping</span>
                     <h3>Discover & Develop</h3>
-                    <p>Complex newer functionality required with incomplete roadmap support (aligns well with data products)</p>
+                    <p>Complex new functionality is required which has incomplete roadmap support (but aligns well to data products)</p>
                 </a>
 
                 <div class="matrix-row-header">Production</div>
-                <a href="#prod-create" class="matrix-cell status-green">
+                <a href="#prod-create" class="matrix-cell">
+                    <span class="status-badge green">On Track</span>
                     <h3>Enrich & Connect</h3>
                     <p>Well covered by existing roadmap</p>
                 </a>
-                <a href="#prod-use" class="matrix-cell status-amber">
+                <a href="#prod-use" class="matrix-cell">
+                    <span class="status-badge amber">In Progress</span>
                     <h3>Decide, Act & Measure</h3>
-                    <p>Incomplete but ongoing focus for areas such as detpacks</p>
+                    <p>Incomplete but ongoing focus for areas such as detection packs</p>
                 </a>
             </div>
         </div>
@@ -1195,37 +1195,37 @@
     <section id="benefits">
         <span class="section-tag">Value Proposition</span>
         <h2>Strategic Benefits</h2>
-        <p class="description">Delivering measurable impact across the organization</p>
+        <p class="description">Analytics-driven uplift across the platform</p>
 
         <div class="benefits-grid">
             <div class="benefit-card">
-                <h3>Reduced TCO</h3>
-                <p>Efficient development reduces total cost of ownership</p>
+                <h3>Validated Decisions</h3>
+                <p>Test and prove decision strategies against historical data before deployment</p>
             </div>
 
             <div class="benefit-card">
-                <h3>Faster Time to Value</h3>
-                <p>Agile development with rapid iteration cycles</p>
+                <h3>Data Scientist Empowerment</h3>
+                <p>Native Python/ML tooling turns DS teams into advocates, not detractors</p>
             </div>
 
             <div class="benefit-card">
-                <h3>Data Scientist Adoption</h3>
-                <p>Native tooling turns DS teams into advocates</p>
+                <h3>Higher Quality Solutions</h3>
+                <p>Population-level what-if analysis enables more effective tuning and stronger outcomes</p>
             </div>
 
             <div class="benefit-card">
-                <h3>Future-Proof Architecture</h3>
-                <p>Ready for AI-driven development approaches</p>
+                <h3>Enterprise Confidence</h3>
+                <p>Validated, documented logic enables efficient governance and faster deployment of enterprise-ready AI</p>
             </div>
 
             <div class="benefit-card">
-                <h3>Competitive Positioning</h3>
-                <p>Strong analytics layer versus ML-first platforms</p>
+                <h3>Customer-Led AI</h3>
+                <p>Lower barriers for customers to build their own AI solutions on Quantexa context</p>
             </div>
 
             <div class="benefit-card">
-                <h3>Customer Empowerment</h3>
-                <p>Reduced barriers for customer-led AI solutions</p>
+                <h3>Point Solution Platform</h3>
+                <p>Foundation for repeatable analytical applications (AML Optimization, Shell Risk, Credit Risk)</p>
             </div>
         </div>
     </section>
