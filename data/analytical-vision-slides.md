@@ -224,8 +224,8 @@ Production features using analytics to increase the value of the platform. Devel
 ================================================================================
 
 - **Section Tag:** Development × Use Context
-- **Title:** Building contextual analytics and decision flows.  
-- **Description:** We support the analytical lifecycle for building decision logic against contextual data. 
+- **Title:** What we enable
+- **Description:** Supporting the analytical lifecycle for  contextual analytics and decisioning.
 - **Layout:** 3 columns [flow]
 - **Mini Matrix:** dev-use-workflow [active]
 
@@ -261,7 +261,7 @@ Next: [What We Provide →](#dev-use-capabilities)
 - **Mini Matrix:** dev-use-workflow [active]
 
 ### Context
-Establish development area which allows our customers to prototype, evaluate and validate different decision logic. Focus on serving third party tools with the contextual data which we uniquely provide.
+Introduce a development area which allows our customers to prototype, evaluate and validate different decision logic. Focus on serving third party tools with appropriate interfaces to the contextual data which we uniquely provide.
 
 ### Card: Temporal Data Views
 - Historical context over multiple points in time, efficiently calculated.
@@ -313,7 +313,25 @@ Establish development area which allows our customers to prototype, evaluate and
 
 
 ================================================================================
-## SLIDE 7: benefits
+## SLIDE 7: status and next steps
+================================================================================
+
+- **Section Tag:** Roadmap
+- **Title:** Current status and next steps
+- **Description:** Existing and planned functionality
+
+### Matrix
+
+| Row | Column | Title | Summary | Status | Links To |
+|-----|--------|-------|---------|--------|----------|
+| Development | Create Context | Configure & Build | Key focus for Q3, analyics to support | amber | dev-create |
+| Development | Use Context | Discover & Develop | Complex newer functionality required wiht incomplete roadmap support (aligns well with data products) | red | dev-use |
+| Production | Create Context | Enrich & Connect | Well covered by existing roadmap | green | prod-create |
+| Production | Use Context | Decide, Act & Measure | Reliable Incomplete but ongoing focus for areas such as detpacks | amber | prod-use |
+
+
+================================================================================
+## SLIDE 8: benefits
 ================================================================================
 
 - **Section Tag:** Value Proposition
@@ -338,24 +356,6 @@ Strong analytics layer versus ML-first platforms
 
 ### Benefit: Customer Empowerment
 Reduced barriers for customer-led AI solutions
-
-
-================================================================================
-## SLIDE 8: status and next steps
-================================================================================
-
-- **Section Tag:** Roadmap
-- **Title:** Current status and next steps
-- **Description:** Existing and planned functionality
-
-### Matrix
-
-| Row | Column | Title | Summary | Links To |
-|-----|--------|-------|---------|----------|
-| Development | Create Context | Configure & Build | Efficient platform configuration maximising quality of context  | dev-create |
-| Development | Use Context | Discover & Develop | Designing decision logic using breadth of approaches: rules, to ML, to AI, to decisions processes | dev-use |
-| Production | Create Context | Enrich & Connect | Transforming raw data into actionable intelligence at scale | prod-create |
-| Production | Use Context | Decide, Act & Measure | Reliable execution of timely decisions at scale| prod-use |
 
 <!--
 ================================================================================
@@ -399,8 +399,10 @@ Do not modify this section unless changing the visual design.
 | Mid Purple | #571E8D | Gradients, secondary elements |
 | Accent Purple | #9A58DA | Interactive elements, highlights |
 | Light Purple | #C9A0F0 | Light accents |
-| Teal | #1AE2BF | Primary accent, CTAs, success states |
+| Teal | #1AE2BF | Primary accent, CTAs, success states (status: green) |
 | Teal Dark | #15B89C | Teal hover states |
+| Amber | #FFC000 | Warnings, attention (status: amber) |
+| Status Red | #E85A5A | Status indicator for early/planned items |
 | White | #FFFFFF | Text on dark backgrounds |
 | Off White | #F7F5FA | Alt backgrounds |
 | Light Gray | #E8E4ED | Borders, dividers |
@@ -442,6 +444,18 @@ Do not modify this section unless changing the visual design.
 - **Cell Title:** Teal color, 16px, weight 700
 - **Cell Summary:** White at 70% opacity, 13px
 - **Click Hint:** Bottom right, 10px uppercase, white at 40% opacity
+
+---
+
+### Status Matrix (Slide 7)
+
+- **Layout:** Same grid as main matrix, but with status-colored borders
+- **Status Colors:** Applied as left border (4px solid) on each cell
+  - `green`: Teal (#1AE2BF) - production ready
+  - `amber`: Amber (#FFC000) - in progress
+  - `red`: Status Red (#E85A5A) - planned/early stage
+- **Status Indicator:** Small colored dot (8px) next to cell title, matching border color
+- **Cell Background:** Subtle tint of status color at 8% opacity
 
 ---
 
