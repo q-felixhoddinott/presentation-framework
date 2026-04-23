@@ -307,7 +307,7 @@ Introduce a development area which allows our customers to prototype, evaluate a
 - **Mini Matrix:** prod-use [active]
 
 ### Context
-Production is where decision logic is operationalized at scale. This includes efficient operationalisation of complex analytical capabilities. Analytics supports this by capturing decision traces for governance and learning, and monitoring ongoing effectiveness to trigger retraining when needed.
+Production is where decision logic is operationalized at scale. This includes efficient operationalisation of complex analytical capabilities. Analytics further supports by capturing decision traces for governance and learning, and monitoring ongoing effectiveness to trigger retraining when needed.
 
 ### Card: Decision Execution
 - Run decision logic against live contextual data at scale in a timely manner
@@ -360,16 +360,16 @@ There is incomplete inclusion of this functionality in existing roadmap.
 - **Layout:** 3 columns grid
 
 ### Benefit: Validated Decisions
-Test and prove decision strategies against historical data before deployment
+Validated, documented logic enables efficient governance and faster deployment of enterprise-ready AI
+
+### Benefit: Reduced TCO
+Automation and model-based approaches reduce specialist skill requirements and manual effort
+
+### Benefit: Faster Time to Value
+Rapid feedback cycles and temporal data accelerate convergence from prototype to production
 
 ### Benefit: Data Scientist Empowerment
 Native Python/ML tooling turns DS teams into advocates, not detractors
-
-### Benefit: Higher Quality Solutions
-Population-level what-if analysis enables more effective tuning and stronger outcomes
-
-### Benefit: Enterprise Confidence
-Validated, documented logic enables efficient governance and faster deployment of enterprise-ready AI
 
 ### Benefit: Customer-Led AI
 Lower barriers for customers to build their own AI solutions on Quantexa context
