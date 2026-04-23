@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slide 5: What We Provide</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --deep-purple: #210C33;
+            --brand-purple: #30124B;
+            --mid-purple: #571E8D;
+            --accent-purple: #9A58DA;
+            --light-purple: #C9A0F0;
+            --teal: #1AE2BF;
+            --teal-dark: #15B89C;
+            --white: #FFFFFF;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(160deg, var(--deep-purple) 0%, var(--brand-purple) 40%, var(--mid-purple) 100%);
+            min-height: 100vh;
+            color: var(--white);
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background:
+                radial-gradient(ellipse at 30% 70%, rgba(26, 226, 191, 0.08) 0%, transparent 50%),
+                radial-gradient(ellipse at 70% 30%, rgba(154, 88, 218, 0.08) 0%, transparent 50%);
+            pointer-events: none;
+        }
+
+        .slide {
+            padding: 100px 60px 60px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .section-tag {
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--teal);
+            background: rgba(26, 226, 191, 0.15);
+            padding: 6px 14px;
+            border-radius: 4px;
+            margin-bottom: 16px;
+        }
+
+        h1 {
+            font-size: clamp(28px, 3vw, 40px);
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            margin-bottom: 12px;
+        }
+
+        .description {
+            font-size: 16px;
+            color: rgba(255, 255, 255, 0.7);
+            max-width: 600px;
+            text-align: center;
+            margin-bottom: 48px;
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+            max-width: 900px;
+            width: 100%;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            padding: 32px;
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            border-color: var(--teal);
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .card.full-width {
+            grid-column: span 2;
+        }
+
+        .card h3 {
+            color: var(--teal);
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+
+        .card ul {
+            list-style: none;
+        }
+
+        .card li {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.8);
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+
+        .card li:last-child {
+            margin-bottom: 0;
+        }
+
+        .card li::before {
+            content: '';
+            width: 8px;
+            height: 8px;
+            background: var(--teal);
+            border-radius: 50%;
+            flex-shrink: 0;
+            margin-top: 6px;
+        }
+
+        .tooltip-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 14px;
+            height: 14px;
+            background: rgba(26, 226, 191, 0.2);
+            color: var(--teal);
+            border-radius: 50%;
+            font-size: 10px;
+            font-weight: 700;
+            margin-left: 6px;
+            cursor: help;
+            position: relative;
+            flex-shrink: 0;
+        }
+
+        .tooltip-icon:hover::after {
+            content: attr(data-tip);
+            position: absolute;
+            bottom: calc(100% + 8px);
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--deep-purple);
+            color: var(--white);
+            font-size: 12px;
+            font-weight: 400;
+            padding: 10px 14px;
+            border-radius: 8px;
+            border: 1px solid rgba(26, 226, 191, 0.3);
+            width: 220px;
+            text-align: center;
+            z-index: 100;
+        }
+
+        .tooltip-icon:hover::before {
+            content: '';
+            position: absolute;
+            bottom: calc(100% + 2px);
+            left: 50%;
+            transform: translateX(-50%);
+            border: 6px solid transparent;
+            border-top-color: rgba(26, 226, 191, 0.3);
+        }
+
+        @media (max-width: 768px) {
+            .slide {
+                padding: 80px 24px 40px;
+            }
+            .cards-grid {
+                grid-template-columns: 1fr;
+            }
+            .card.full-width {
+                grid-column: span 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section class="slide" id="dev-use-capabilities">
+        <span class="section-tag">Development × Use Context</span>
+        <h1>What We Provide</h1>
+        <p class="description">Sandpit capabilities enabling the analytical lifecycle</p>
+
+        <div class="cards-grid">
+            <div class="card">
+                <h3>Temporal Data Views</h3>
+                <ul>
+                    <li>Historical context over multiple resolver runs</li>
+                    <li>Point-in-time analysis for any date</li>
+                    <li>What-if analysis and backtesting</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Security & Access</h3>
+                <ul>
+                    <li>
+                        <span>IT-managed 'good enough' security</span>
+                        <span class="tooltip-icon" data-tip="Pragmatic security provides less capabilities than dynamic">?</span>
+                    </li>
+                    <li>Masking / censorship capabilities (PII)</li>
+                    <li>Role-based access to sensitive data</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Catalog & Semantic Layer</h3>
+                <ul>
+                    <li>Unified view of entities, graphs, scores</li>
+                    <li>Feature store for reusable artifacts</li>
+                    <li>Data simplification for development</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Analytical Tooling</h3>
+                <ul>
+                    <li>Open interfaces to native Data Science capabilities</li>
+                    <li>Proprietary tools where USP exists, e.g. Graph tooling, sampling strategies</li>
+                    <li>Model Monitoring</li>
+                    <li>Sampling strategies for efficiency</li>
+                </ul>
+            </div>
+
+            <div class="card full-width">
+                <h3>All Users</h3>
+                <ul>
+                    <li>Accessible tools provide proven analytics capabilities to wider user base</li>
+                    <li>Interfaces provide Quantexa Context to 3rd party AI</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

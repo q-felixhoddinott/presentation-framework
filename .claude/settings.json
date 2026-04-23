@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python*)",
+      "Bash(uv*)",
+      "Bash(ls*)",
+      "Bash(pwd)",
+      "Bash(git*)",
+      "Bash(playwright*)",
+      "Read(**/*)",
+      "Write(**/*)",
+      "Edit(**/*)"
+    ]
+  }
+}

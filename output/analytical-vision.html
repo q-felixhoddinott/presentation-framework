@@ -1,0 +1,1169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics Impact - Analytical Vision</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --deep-purple: #210C33;
+            --brand-purple: #30124B;
+            --mid-purple: #571E8D;
+            --accent-purple: #9A58DA;
+            --light-purple: #C9A0F0;
+            --teal: #1AE2BF;
+            --teal-dark: #15B89C;
+            --white: #FFFFFF;
+            --off-white: #F7F5FA;
+            --light-gray: #E8E4ED;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-snap-type: y mandatory;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(160deg, var(--deep-purple) 0%, var(--brand-purple) 40%, var(--mid-purple) 100%);
+            background-attachment: fixed;
+            min-height: 100vh;
+            color: var(--white);
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background:
+                radial-gradient(ellipse at 30% 70%, rgba(26, 226, 191, 0.08) 0%, transparent 50%),
+                radial-gradient(ellipse at 70% 30%, rgba(154, 88, 218, 0.08) 0%, transparent 50%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        /* Navigation Bar */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 64px;
+            background: rgba(33, 12, 51, 0.95);
+            backdrop-filter: blur(20px);
+            display: flex;
+            align-items: center;
+            padding: 0 32px;
+            z-index: 1000;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-mark {
+            width: 36px;
+            height: 36px;
+            background: linear-gradient(135deg, var(--teal), var(--accent-purple));
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 18px;
+            cursor: pointer;
+            text-decoration: none;
+            color: var(--white);
+        }
+
+        .nav-title {
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 4px;
+            margin-left: auto;
+        }
+
+        .nav-links a {
+            font-size: 12px;
+            font-weight: 500;
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            padding: 8px 12px;
+            border-radius: 6px;
+            transition: all 0.2s;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: var(--white);
+            background: rgba(87, 30, 141, 0.2);
+        }
+
+        /* Slides */
+        section {
+            min-height: 100vh;
+            padding: 100px 60px 60px;
+            scroll-snap-align: start;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+        }
+
+        /* Slide Indicator Dots */
+        .slide-dots {
+            position: fixed;
+            right: 24px;
+            top: 50%;
+            transform: translateY(-50%);
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            z-index: 100;
+        }
+
+        .slide-dots a {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            transition: all 0.3s;
+        }
+
+        .slide-dots a:hover {
+            background: rgba(255, 255, 255, 0.6);
+        }
+
+        .slide-dots a.active {
+            background: var(--teal);
+            transform: scale(1.3);
+        }
+
+        /* Home Button */
+        .home-btn {
+            position: fixed;
+            bottom: 32px;
+            right: 32px;
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--teal), var(--accent-purple));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 20px rgba(26, 226, 191, 0.3);
+            cursor: pointer;
+            transition: all 0.3s;
+            z-index: 100;
+            text-decoration: none;
+        }
+
+        .home-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 30px rgba(26, 226, 191, 0.4);
+        }
+
+        .home-btn svg {
+            width: 24px;
+            height: 24px;
+            fill: var(--white);
+        }
+
+        /* Section Tag */
+        .section-tag {
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--teal);
+            background: rgba(26, 226, 191, 0.15);
+            padding: 6px 14px;
+            border-radius: 4px;
+            margin-bottom: 16px;
+        }
+
+        h1 {
+            font-size: clamp(32px, 4vw, 48px);
+            font-weight: 800;
+            letter-spacing: -1px;
+            margin-bottom: 12px;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: clamp(28px, 3vw, 40px);
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            margin-bottom: 12px;
+            text-align: center;
+        }
+
+        .description {
+            font-size: 16px;
+            color: rgba(255, 255, 255, 0.7);
+            max-width: 600px;
+            text-align: center;
+            margin-bottom: 48px;
+        }
+
+        /* Inline styling */
+        .teal {
+            color: var(--teal);
+        }
+
+        .purple {
+            color: var(--accent-purple);
+        }
+
+        .bold {
+            font-weight: 600;
+        }
+
+        /* North Star Quote */
+        .north-star {
+            background: rgba(26, 226, 191, 0.08);
+            border-left: 4px solid var(--teal);
+            border-radius: 0 12px 12px 0;
+            padding: 24px 32px;
+            margin-bottom: 32px;
+            max-width: 800px;
+        }
+
+        .north-star p {
+            font-size: 16px;
+            font-style: italic;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .north-star .citation {
+            font-size: 12px;
+            color: var(--teal);
+            font-style: normal;
+            margin-top: 8px;
+        }
+
+        .introduction {
+            font-size: 15px;
+            color: rgba(255, 255, 255, 0.8);
+            max-width: 700px;
+            text-align: center;
+            margin-bottom: 48px;
+            line-height: 1.6;
+        }
+
+        /* Matrix Grid */
+        .matrix-container {
+            width: 100%;
+            max-width: 900px;
+        }
+
+        .matrix {
+            display: grid;
+            grid-template-columns: 160px 1fr 1fr;
+            gap: 4px;
+        }
+
+        .matrix-corner {
+            background: transparent;
+        }
+
+        .matrix-col-header {
+            background: linear-gradient(180deg, var(--teal), var(--teal-dark));
+            color: var(--deep-purple);
+            padding: 16px;
+            text-align: center;
+            font-weight: 700;
+            font-size: 14px;
+            border-radius: 12px 12px 0 0;
+        }
+
+        .matrix-col-header .header-tip {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 16px;
+            height: 16px;
+            background: rgba(33, 12, 51, 0.2);
+            color: var(--deep-purple);
+            border-radius: 50%;
+            font-size: 11px;
+            font-weight: 700;
+            margin-left: 6px;
+            cursor: help;
+            position: relative;
+        }
+
+        .matrix-col-header .header-tip:hover::after {
+            content: attr(data-tip);
+            position: absolute;
+            top: calc(100% + 8px);
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--deep-purple);
+            color: var(--white);
+            font-size: 12px;
+            font-weight: 400;
+            padding: 12px 16px;
+            border-radius: 8px;
+            border: 1px solid var(--teal);
+            width: 240px;
+            text-align: center;
+            z-index: 100;
+            white-space: normal;
+            line-height: 1.4;
+        }
+
+        .matrix-row-header {
+            background: linear-gradient(90deg, var(--mid-purple), var(--accent-purple));
+            color: var(--white);
+            padding: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 14px;
+            border-radius: 12px 0 0 12px;
+        }
+
+        .matrix-row-header .header-tip {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 16px;
+            height: 16px;
+            background: rgba(255, 255, 255, 0.2);
+            color: var(--white);
+            border-radius: 50%;
+            font-size: 11px;
+            font-weight: 700;
+            margin-left: 6px;
+            cursor: help;
+            position: relative;
+        }
+
+        .matrix-row-header .header-tip:hover::after {
+            content: attr(data-tip);
+            position: absolute;
+            left: calc(100% + 8px);
+            top: 50%;
+            transform: translateY(-50%);
+            background: var(--deep-purple);
+            color: var(--white);
+            font-size: 12px;
+            font-weight: 400;
+            padding: 12px 16px;
+            border-radius: 8px;
+            border: 1px solid var(--teal);
+            width: 220px;
+            text-align: left;
+            z-index: 100;
+            white-space: normal;
+            line-height: 1.4;
+        }
+
+        .matrix-cell {
+            background: rgba(255, 255, 255, 0.06);
+            border: 2px solid transparent;
+            padding: 32px;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+
+        .matrix-cell:hover {
+            background: rgba(26, 226, 191, 0.15);
+            border-color: var(--teal);
+            transform: scale(1.02);
+        }
+
+        .matrix-cell h3 {
+            color: var(--teal);
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .matrix-cell p {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 13px;
+            line-height: 1.5;
+        }
+
+        .click-hint {
+            font-size: 10px;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.4);
+            margin-top: 12px;
+            text-align: right;
+        }
+
+        /* Scroll Hint */
+        .scroll-hint {
+            position: absolute;
+            bottom: 32px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 12px;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateX(-50%) translateY(0); }
+            50% { transform: translateX(-50%) translateY(8px); }
+        }
+
+        /* Mini Matrix Navigation */
+        .mini-matrix {
+            position: absolute;
+            top: 80px;
+            right: 60px;
+            display: grid;
+            grid-template-columns: 60px 80px 80px;
+            gap: 2px;
+            opacity: 0.7;
+            transition: opacity 0.3s;
+        }
+
+        .mini-matrix:hover {
+            opacity: 1;
+        }
+
+        .mini-matrix .corner {
+            background: transparent;
+        }
+
+        .mini-matrix .col-header {
+            background: linear-gradient(180deg, var(--teal), var(--teal-dark));
+            color: var(--deep-purple);
+            font-size: 8px;
+            font-weight: 700;
+            padding: 6px;
+            text-align: center;
+        }
+
+        .mini-matrix .row-header {
+            background: linear-gradient(90deg, var(--mid-purple), var(--accent-purple));
+            color: var(--white);
+            font-size: 8px;
+            font-weight: 700;
+            padding: 6px;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .mini-matrix a {
+            background: rgba(255, 255, 255, 0.1);
+            font-size: 7px;
+            padding: 8px;
+            text-align: center;
+            text-decoration: none;
+            color: rgba(255, 255, 255, 0.7);
+            border: 2px solid transparent;
+            transition: all 0.2s;
+        }
+
+        .mini-matrix a:hover {
+            background: rgba(26, 226, 191, 0.15);
+            border-color: var(--teal);
+        }
+
+        .mini-matrix a.active {
+            background: rgba(26, 226, 191, 0.25);
+            border-color: var(--teal);
+            color: var(--teal);
+        }
+
+        /* Cards Grid */
+        .cards-grid {
+            display: grid;
+            gap: 24px;
+            max-width: 900px;
+            width: 100%;
+        }
+
+        .cards-grid.cols-2 {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .cards-grid.cols-3 {
+            grid-template-columns: repeat(3, 1fr);
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            padding: 32px;
+            transition: all 0.3s;
+        }
+
+        .card:hover {
+            border-color: var(--teal);
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .card.full-width {
+            grid-column: 1 / -1;
+        }
+
+        .card h3 {
+            color: var(--teal);
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+
+        .card ul {
+            list-style: none;
+        }
+
+        .card li {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.8);
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+
+        .card li:last-child {
+            margin-bottom: 0;
+        }
+
+        .card li::before {
+            content: '';
+            width: 8px;
+            height: 8px;
+            background: var(--teal);
+            border-radius: 50%;
+            flex-shrink: 0;
+            margin-top: 6px;
+        }
+
+        .arrow {
+            color: var(--teal);
+            margin: 0 4px;
+        }
+
+        /* Tooltip */
+        .tooltip-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 14px;
+            height: 14px;
+            background: rgba(26, 226, 191, 0.2);
+            color: var(--teal);
+            border-radius: 50%;
+            font-size: 10px;
+            font-weight: 700;
+            margin-left: 6px;
+            cursor: help;
+            position: relative;
+            flex-shrink: 0;
+        }
+
+        .tooltip-icon:hover::after {
+            content: attr(data-tip);
+            position: absolute;
+            bottom: calc(100% + 8px);
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--deep-purple);
+            color: var(--white);
+            font-size: 12px;
+            font-weight: 400;
+            padding: 10px 14px;
+            border-radius: 8px;
+            border: 1px solid rgba(26, 226, 191, 0.3);
+            width: 220px;
+            text-align: center;
+            z-index: 100;
+            white-space: normal;
+        }
+
+        /* Continuation Hint */
+        .continuation-hint {
+            margin-top: 32px;
+        }
+
+        .continuation-hint a {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.6);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .continuation-hint a:hover {
+            color: var(--teal);
+        }
+
+        /* Slide intro text */
+        .slide-intro {
+            font-size: 15px;
+            color: rgba(255, 255, 255, 0.7);
+            max-width: 600px;
+            text-align: center;
+            margin-bottom: 32px;
+        }
+
+        /* Benefits Grid */
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            max-width: 1000px;
+        }
+
+        .benefit-card {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 24px;
+            text-align: center;
+            transition: all 0.3s;
+        }
+
+        .benefit-card:hover {
+            border-color: var(--teal);
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .benefit-card h3 {
+            color: var(--teal);
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .benefit-card p {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 13px;
+            line-height: 1.5;
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .cards-grid.cols-2,
+            .cards-grid.cols-3 {
+                grid-template-columns: 1fr;
+            }
+            .mini-matrix {
+                display: none;
+            }
+        }
+
+        @media (max-width: 800px) {
+            .benefits-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            section {
+                padding: 80px 24px 40px;
+            }
+            .matrix {
+                grid-template-columns: 100px 1fr 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+            .slide-dots {
+                display: none;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .benefits-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">
+            <a href="#matrix" class="logo-mark">Q</a>
+            <span class="nav-title">Analytics Impact</span>
+        </div>
+        <div class="nav-links">
+            <a href="#matrix">Matrix</a>
+            <a href="#dev-create">Dev: Create</a>
+            <a href="#prod-create">Prod: Create</a>
+            <a href="#dev-use-workflow">DS Workflow</a>
+            <a href="#dev-use-capabilities">DS Capabilities</a>
+            <a href="#prod-use">Prod: Use</a>
+            <a href="#benefits">Benefits</a>
+            <a href="#status">Status</a>
+        </div>
+    </nav>
+
+    <!-- Slide Indicator Dots -->
+    <div class="slide-dots">
+        <a href="#matrix" title="Matrix"></a>
+        <a href="#dev-create" title="Dev: Create"></a>
+        <a href="#prod-create" title="Prod: Create"></a>
+        <a href="#dev-use-workflow" title="DS Workflow"></a>
+        <a href="#dev-use-capabilities" title="DS Capabilities"></a>
+        <a href="#prod-use" title="Prod: Use"></a>
+        <a href="#benefits" title="Benefits"></a>
+        <a href="#status" title="Status"></a>
+    </div>
+
+    <!-- Home Button -->
+    <a href="#matrix" class="home-btn">
+        <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+    </a>
+
+    <!-- SLIDE 1: matrix -->
+    <section id="matrix">
+        <div class="north-star">
+            <p>To empower organizations to drive confident decision-making with trusted, context-driven data and AI.</p>
+            <div class="citation">Quantexa North Star</div>
+        </div>
+
+        <p class="introduction">
+            Analytics must enable the North Star throughout both the <span class="teal bold">data lifecycle</span> and the <span class="purple bold">development lifecycle</span>, optimising decision intelligence in terms of both quality and efficiency.
+        </p>
+
+        <div class="matrix-container">
+            <div class="matrix">
+                <div class="matrix-corner"></div>
+                <div class="matrix-col-header">Create Context <span class="header-tip" data-tip="Transform raw data into Quantexa context. Customer configured out of the box logic to create the entities, graphs, and scores and derived characteristics that inform decision-making.">?</span></div>
+                <div class="matrix-col-header">Use Context <span class="header-tip" data-tip="Facilitate customer USPs through contextual decisions.">?</span></div>
+
+                <div class="matrix-row-header">Development <span class="header-tip" data-tip="Configure the platform and the logic it serves. Tune, test, and validate before deploying to production.">?</span></div>
+                <a href="#dev-create" class="matrix-cell">
+                    <h3>Configure & Build</h3>
+                    <p>Efficient platform configuration maximising quality of context</p>
+                    <div class="click-hint">Click to explore →</div>
+                </a>
+                <a href="#dev-use-workflow" class="matrix-cell">
+                    <h3>Discover & Develop</h3>
+                    <p>Designing decision logic using breadth of approaches: rules, to ML, to AI, to decisions processes</p>
+                    <div class="click-hint">Click to explore →</div>
+                </a>
+
+                <div class="matrix-row-header">Production <span class="header-tip" data-tip="Run logic at scale with operational reliability.">?</span></div>
+                <a href="#prod-create" class="matrix-cell">
+                    <h3>Enrich & Connect</h3>
+                    <p>Transforming raw data into actionable intelligence at scale</p>
+                    <div class="click-hint">Click to explore →</div>
+                </a>
+                <a href="#prod-use" class="matrix-cell">
+                    <h3>Decide, Act & Measure</h3>
+                    <p>Reliable execution of timely decisions at scale</p>
+                    <div class="click-hint">Click to explore →</div>
+                </a>
+            </div>
+        </div>
+
+        <div class="scroll-hint">
+            <span>Scroll to explore</span>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+        </div>
+    </section>
+
+    <!-- SLIDE 2: dev-create -->
+    <section id="dev-create">
+        <div class="mini-matrix">
+            <div class="corner"></div>
+            <div class="col-header">Create</div>
+            <div class="col-header">Use</div>
+            <div class="row-header">Dev</div>
+            <a href="#dev-create" class="active">Configure & Build</a>
+            <a href="#dev-use-workflow">Discover & Develop</a>
+            <div class="row-header">Prod</div>
+            <a href="#prod-create">Enrich & Connect</a>
+            <a href="#prod-use">Decide & Act</a>
+        </div>
+
+        <span class="section-tag">Development × Create Context</span>
+        <h2>Configure & Build</h2>
+        <p class="description">Accelerate platform configuration and improve quality of output</p>
+
+        <div class="cards-grid cols-2">
+            <div class="card">
+                <h3>Automated Development</h3>
+                <ul>
+                    <li>ETL generation <span class="arrow">→</span> Reduced TCO, faster time to value</li>
+                    <li>Schema inference <span class="arrow">→</span> Efficiency and quality</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Quality Measurement</h3>
+                <ul>
+                    <li>Objective measurement of feature quality <span class="arrow">→</span> Prioritise effort based on impact</li>
+                    <li>Monitor performance <span class="arrow">→</span> Prove ongoing efficacy and identify issues early.</li>
+                </ul>
+            </div>
+
+            <div class="card full-width">
+                <h3>Iterative Development and Tuning</h3>
+                <ul>
+                    <li>Rapid feedback cycles <span class="arrow">→</span> Faster convergence</li>
+                    <li>Temporal data <span class="arrow">→</span> More robust and accurate measurement</li>
+                    <li>A/B testing <span class="arrow">→</span> Confident configuration choices</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 3: prod-create -->
+    <section id="prod-create">
+        <div class="mini-matrix">
+            <div class="corner"></div>
+            <div class="col-header">Create</div>
+            <div class="col-header">Use</div>
+            <div class="row-header">Dev</div>
+            <a href="#dev-create">Configure & Build</a>
+            <a href="#dev-use-workflow">Discover & Develop</a>
+            <div class="row-header">Prod</div>
+            <a href="#prod-create" class="active">Enrich & Connect</a>
+            <a href="#prod-use">Decide & Act</a>
+        </div>
+
+        <span class="section-tag">Production × Create Context</span>
+        <h2>Enrich & Connect</h2>
+        <p class="description">Transform raw data into actionable intelligence at scale</p>
+
+        <div class="cards-grid cols-2">
+            <div class="card">
+                <h3>Data Ingestion</h3>
+                <ul>
+                    <li>Text-to-networks transformation</li>
+                    <li>Intelligent parsing and extraction</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Entity Resolution</h3>
+                <ul>
+                    <li>Fuzzy matching algorithms</li>
+                    <li>Probabilistic linkage</li>
+                    <li>Hedgehog linking</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Graphs</h3>
+                <ul>
+                    <li>Relationship groups (households, hierarchies)</li>
+                    <li>Influence networks (pagerank)</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Contextual Enrichment</h3>
+                <ul>
+                    <li>OOTB scoring</li>
+                    <li>Feature generation</li>
+                    <li>Behavioral pattern detection (anomaly etc)</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 4: dev-use-workflow -->
+    <section id="dev-use-workflow">
+        <div class="mini-matrix">
+            <div class="corner"></div>
+            <div class="col-header">Create</div>
+            <div class="col-header">Use</div>
+            <div class="row-header">Dev</div>
+            <a href="#dev-create">Configure & Build</a>
+            <a href="#dev-use-workflow" class="active">Discover & Develop</a>
+            <div class="row-header">Prod</div>
+            <a href="#prod-create">Enrich & Connect</a>
+            <a href="#prod-use">Decide & Act</a>
+        </div>
+
+        <span class="section-tag">Development × Use Context</span>
+        <h2>What Users Do</h2>
+        <p class="description">The analytical lifecycle for building decision logic</p>
+
+        <p class="slide-intro">Serve all users from business users configuring predesigned logic, to Data Scientists with wider range of capabilities.</p>
+
+        <div class="cards-grid cols-3">
+            <div class="card">
+                <h3>Discovery</h3>
+                <ul>
+                    <li>Identify relevant context</li>
+                    <li>Data-driven discovery of decision strategies</li>
+                    <li>Rapid prototyping against real data</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Develop</h3>
+                <ul>
+                    <li>Tune out of the box decision logic</li>
+                    <li>Agile development and tuning of rules, models and decision flows</li>
+                    <li>Accessible tools, Python, notebooks, ML frameworks</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Evaluate & Document</h3>
+                <ul>
+                    <li>Validate against historical data</li>
+                    <li>Compare approaches systematically</li>
+                    <li>Record objectively measured performance and development decisions.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="continuation-hint">
+            <a href="#dev-use-capabilities">Next: What We Provide →</a>
+        </div>
+    </section>
+
+    <!-- SLIDE 5: dev-use-capabilities -->
+    <section id="dev-use-capabilities">
+        <div class="mini-matrix">
+            <div class="corner"></div>
+            <div class="col-header">Create</div>
+            <div class="col-header">Use</div>
+            <div class="row-header">Dev</div>
+            <a href="#dev-create">Configure & Build</a>
+            <a href="#dev-use-workflow" class="active">Discover & Develop</a>
+            <div class="row-header">Prod</div>
+            <a href="#prod-create">Enrich & Connect</a>
+            <a href="#prod-use">Decide & Act</a>
+        </div>
+
+        <span class="section-tag">Development × Use Context</span>
+        <h2>What We Provide</h2>
+        <p class="description">Sandpit capabilities enabling the analytical lifecycle</p>
+
+        <div class="cards-grid cols-2">
+            <div class="card">
+                <h3>Temporal Data Views</h3>
+                <ul>
+                    <li>Historical context over multiple resolver runs</li>
+                    <li>Point-in-time analysis for any date</li>
+                    <li>What-if analysis and backtesting</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Security & Access</h3>
+                <ul>
+                    <li>
+                        <span>IT-managed 'good enough' security</span>
+                        <span class="tooltip-icon" data-tip="Pragmatic security provides less capabilities than dynamic but overcomes the open door approach">?</span>
+                    </li>
+                    <li>Masking / censorship capabilities (PII)</li>
+                    <li>Role-based access to sensitive data</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Catalog & Semantic Layer</h3>
+                <ul>
+                    <li>Unified view of entities, graphs, scores</li>
+                    <li>Feature store for reusable artifacts</li>
+                    <li>Data simplification for development</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Analytical Tooling</h3>
+                <ul>
+                    <li>Open interfaces to native Data Science capabilities</li>
+                    <li>Proprietary tools where USP exists, e.g. Graph tooling, sampling strategies</li>
+                    <li>Model Monitoring, capture of decision strategy decisions</li>
+                </ul>
+            </div>
+
+            <div class="card full-width">
+                <h3>All Users</h3>
+                <ul>
+                    <li>Accessible tools provide proven analytics capabilities to wider user base</li>
+                    <li>Interfaces provide Quantexa Context to 3rd party AI</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 6: prod-use -->
+    <section id="prod-use">
+        <div class="mini-matrix">
+            <div class="corner"></div>
+            <div class="col-header">Create</div>
+            <div class="col-header">Use</div>
+            <div class="row-header">Dev</div>
+            <a href="#dev-create">Configure & Build</a>
+            <a href="#dev-use-workflow">Discover & Develop</a>
+            <div class="row-header">Prod</div>
+            <a href="#prod-create">Enrich & Connect</a>
+            <a href="#prod-use" class="active">Decide & Act</a>
+        </div>
+
+        <span class="section-tag">Production × Use Context</span>
+        <h2>Decide & Act</h2>
+        <p class="description">Execute decisions with confidence and operational reliability</p>
+
+        <div class="cards-grid cols-3">
+            <div class="card">
+                <h3>Deployment</h3>
+                <ul>
+                    <li>Promote to production with confidence</li>
+                    <li>CI/CD pipelines and scheduling</li>
+                    <li>Zero-downtime releases</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Monitor & Feedback</h3>
+                <ul>
+                    <li>Track data freshness and pipeline health</li>
+                    <li>Model drift detection and alerting</li>
+                    <li>Usage metrics and business impact</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Maintenance & Iteration</h3>
+                <ul>
+                    <li>Performance tuning and optimization</li>
+                    <li>Schema evolution handling</li>
+                    <li>Continuous improvement from feedback</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 7: benefits -->
+    <section id="benefits">
+        <span class="section-tag">Value Proposition</span>
+        <h2>Strategic Benefits</h2>
+        <p class="description">Delivering measurable impact across the organization</p>
+
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <h3>Reduced TCO</h3>
+                <p>Efficient development reduces total cost of ownership</p>
+            </div>
+
+            <div class="benefit-card">
+                <h3>Faster Time to Value</h3>
+                <p>Agile development with rapid iteration cycles</p>
+            </div>
+
+            <div class="benefit-card">
+                <h3>Data Scientist Adoption</h3>
+                <p>Native tooling turns DS teams into advocates</p>
+            </div>
+
+            <div class="benefit-card">
+                <h3>Future-Proof Architecture</h3>
+                <p>Ready for AI-driven development approaches</p>
+            </div>
+
+            <div class="benefit-card">
+                <h3>Competitive Positioning</h3>
+                <p>Strong analytics layer versus ML-first platforms</p>
+            </div>
+
+            <div class="benefit-card">
+                <h3>Customer Empowerment</h3>
+                <p>Reduced barriers for customer-led AI solutions</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 8: status -->
+    <section id="status">
+        <span class="section-tag">Summary</span>
+        <h2>Current Status and Next Steps</h2>
+        <p class="description">Existing and planned functionality</p>
+
+        <div class="matrix-container">
+            <div class="matrix">
+                <div class="matrix-corner"></div>
+                <div class="matrix-col-header">Create Context</div>
+                <div class="matrix-col-header">Use Context</div>
+
+                <div class="matrix-row-header">Development</div>
+                <a href="#dev-create" class="matrix-cell">
+                    <h3>Configure & Build</h3>
+                    <p>Efficient platform configuration maximising quality of context</p>
+                </a>
+                <a href="#dev-use-workflow" class="matrix-cell">
+                    <h3>Discover & Develop</h3>
+                    <p>Designing decision logic using breadth of approaches: rules, to ML, to AI, to decisions processes</p>
+                </a>
+
+                <div class="matrix-row-header">Production</div>
+                <a href="#prod-create" class="matrix-cell">
+                    <h3>Enrich & Connect</h3>
+                    <p>Transforming raw data into actionable intelligence at scale</p>
+                </a>
+                <a href="#prod-use" class="matrix-cell">
+                    <h3>Decide, Act & Measure</h3>
+                    <p>Reliable execution of timely decisions at scale</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Interactive Behavior: Scroll tracking with IntersectionObserver (50% threshold)
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('.nav-links a');
+        const dots = document.querySelectorAll('.slide-dots a');
+        const homeBtn = document.querySelector('.home-btn');
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const id = entry.target.id;
+
+                    // Update nav links - add active class to matching href
+                    navLinks.forEach(link => {
+                        link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
+                    });
+
+                    // Update slide indicator dots - add active class to matching href
+                    dots.forEach(dot => {
+                        dot.classList.toggle('active', dot.getAttribute('href') === `#${id}`);
+                    });
+
+                    // Show/hide home button based on whether current slide is matrix
+                    homeBtn.style.display = id === 'matrix' ? 'none' : 'flex';
+                }
+            });
+        }, { threshold: 0.5 });
+
+        sections.forEach(section => observer.observe(section));
+    </script>
+</body>
+</html>

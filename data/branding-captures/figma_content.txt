@@ -1,0 +1,11 @@
+=== INITIAL ===
+Screenreader support is currently disabled. To enable it, use the Accessibility settings from the Options menu.
+
+Restart
+R
+
+=== AFTER NAVIGATION ===
+Screenreader support is currently disabled. To enable it, use the Accessibility settings from the Options menu.
+
+Restart
+R

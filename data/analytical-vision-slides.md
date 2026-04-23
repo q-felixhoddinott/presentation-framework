@@ -1,0 +1,589 @@
+# Analytical Vision Slides
+
+Source document for HTML presentation generation.
+
+---
+
+## RENDERING INSTRUCTIONS
+
+Follow these rules exactly when generating HTML from this document:
+
+### Order
+1. Render slides in the exact order they appear in this document (SLIDE 1, SLIDE 2, etc.)
+2. Within each slide, render elements in the exact order they appear under that slide heading
+3. Never reorder elements for aesthetic reasons
+
+### Content Mapping
+- Each `## SLIDE N: id` block becomes a `<section id="id">` element
+- Each `### Card: Title` becomes a card with that title and the bullet list below it
+- Each `### Benefit: Title` becomes a benefit card with the paragraph below as description
+- Bullet items with `→` render as feature → benefit (arrow preserved in output)
+- Bullet items with `[tip: text]` render with a tooltip icon showing text on hover
+- Tables define structured data (matrix cells, vision pillars) - preserve row order
+- Cards can have varying numbers of items - don't pad to force consistency
+
+### Formatting
+- Apply styles from the FORMATTING SPECIFICATION section exactly as defined
+- Do not invent new styles or modify existing ones
+- Use the exact color hex codes, font sizes, spacing values specified
+
+### Inline Styling
+- `[teal: text]` renders text in Teal (#1AE2BF)
+- `[purple: text]` renders text in Accent Purple (#9A58DA)
+- `[bold: text]` renders text in bold (weight 600)
+- Styles can combine: `[teal bold: text]` for teal bold text
+
+### Navigation
+- Regenerate navigation elements from current document on each render:
+  - Nav bar links: One link per slide, using Navigation Labels table for text (or slide title if no label defined)
+  - Slide indicator dots: One dot per slide, in document order
+- All slides must appear in both nav links and slide dots
+- Matrix cells link to their "Links To" slide ID
+
+### Comments
+- Single line: `// comment text`
+- Multi-line/section: `<!-- comment text -->`
+- Both are ignored during rendering
+- Use for notes, TODOs, or explanations that should not appear in HTML
+
+### Formatting Hints
+- `[click-hint: text]` renders as a small hint at bottom-right of element (10px uppercase, 40% opacity)
+- `[tip: text]` renders as a tooltip icon with hover popup
+- `[full-width]` on a card makes it span all columns in the grid
+- To use literal brackets, escape with backslash: `\[not a hint\]`
+
+### Card Layout
+- In 2-column layouts with an odd number of cards, the final card automatically spans full width
+- Use `[full-width]` to force any card to span all columns regardless of position
+
+### Clickable Links
+- Markdown links `[text](url)` render as styled anchor elements
+- Internal links use `#slide-id` format (e.g., `[Next →](#dev-use-capabilities)`)
+- Continuation hints (e.g., `Next: [What We Provide →](#dev-use-capabilities)`) render as navigation prompts
+
+### Consistency
+- If regenerating, produce identical HTML for identical markdown input
+- Only change HTML output when markdown content or formatting spec changes
+
+### Regeneration
+- HTML is regenerated only when prompted by the user
+- This markdown is the single source of truth; always follow it exactly
+- If existing HTML differs from current markdown, the markdown is correct — regenerate from markdown, do not preserve old HTML behavior
+- Do not manually edit the HTML file directly; all changes flow from this markdown
+- When regenerating, run `git diff` on this file to identify changes since last commit and ensure all are reflected in HTML
+
+---
+
+## Metadata
+
+- **Title:** Analytics Impact 
+- **Subtitle:** Analytical Vision
+- **Date:** April 2026
+- **Version:** 1.2
+
+---
+
+## Navigation Labels
+
+| Slide ID | Nav Label |
+|----------|-----------|
+| matrix | Matrix |
+| dev-create | Dev: Create |
+| prod-create | Prod: Create |
+| dev-use-workflow | DS Workflow |
+| dev-use-capabilities | DS Capabilities |
+| prod-use | Prod: Use |
+| benefits | Benefits |
+| status | Status |
+
+
+================================================================================
+## SLIDE 1: matrix
+================================================================================
+
+### North Star
+
+
+> Quantexa North Star: To empower organizations to drive confident decision-making with trusted, context-driven data and AI. 
+
+### Introduction
+
+Analytics must enable the North Star throughout both the [teal bold: data lifecycle] and the [purple bold: development lifecycle], optimising decision intelligence in terms of both quality and efficiency.
+
+### Matrix Column Headers
+
+| Column | Label | Tooltip |
+|--------|-------|---------|
+| Left | Create Context | Transform raw data into Quantexa context. Customer configured out-of-the-box logic to create the entities, graphs, scores and derived characteristics that inform decision-making.  |
+| Right | Use Context | Facilitate customer USPs through custom contextal decisions. |
+
+### Matrix Row Headers
+
+| Row | Label | Tooltip |
+|-----|-------|---------|
+| Top | Development | Configure the platform and the logic it serves. Tune, test, and validate before deploying to production. |
+| Bottom | Production | Run logic at scale with operational reliability. |
+// Real-time decisions, monitoring, and continuous improvement. 
+
+### Matrix Cells
+
+| Row | Column | Title | Summary | Links To |
+|-----|--------|-------|---------|----------|
+| Development | Create Context | Configure & Build | Efficient platform configuration maximising quality of context [click-hint: Click to explore →] | dev-create |
+| Development | Use Context | Discover & Develop | Designing decision logic using breadth of approaches: rules, to ML, to AI, to decisions processes [click-hint: Click to explore →] | dev-use |
+| Production | Create Context | Enrich & Connect | Transforming raw data into actionable intelligence at scale [click-hint: Click to explore →] | prod-create |
+| Production | Use Context | Decide, Act & Measure | Reliable execution of timely decisions at scale [click-hint: Click to explore →] | prod-use |
+
+### Mini Matrix Definition
+
+The mini matrix appears on slides 2-6 as a compact navigation reference. Define once here; each detail slide references it.
+
+| Row | Column | Short Title | Links To |
+|-----|--------|-------------|----------|
+| Dev | Create | Configure & Build | dev-create |
+| Dev | Use | Discover & Develop | dev-use-workflow |
+| Prod | Create | Enrich & Connect | prod-create |
+| Prod | Use | Decide & Act | prod-use |
+
+
+================================================================================
+## SLIDE 2: dev-create
+================================================================================
+
+- **Section Tag:** Development × Create Context
+- **Title:** Configure & Build
+- **Description:** Accelerate platform configuration and improve quality of output
+- **Layout:** 2 columns
+- **Mini Matrix:** dev-create [active]
+
+### Card: Automated Development
+- ETL generation → Reduced TCO, faster time to value
+- Schema inference → Efficiency and quality
+
+### Card: Quality Measurement 
+- Objective measurement of feature quality → Prioritise effort based on impact
+- Monitor performance → Prove ongoing efficacy and identify issues early. 
+
+### Card: Iterative development and Tuning
+- Rapid feedback cycles → Faster convergence
+- Temporal data → More robust and accurate measurement
+- A/B testing → Confident configuration choices
+
+
+
+================================================================================
+## SLIDE 3: prod-create
+================================================================================
+
+- **Section Tag:** Production × Create Context
+- **Title:** Enrich & Connect
+- **Description:** Transform raw data into actionable intelligence at scale
+- **Layout:** 2 columns
+- **Mini Matrix:** prod-create [active]
+
+### Card: Data Ingestion
+- Text-to-networks transformation
+- Intelligent parsing and extraction
+// - Multi-format handling at scale
+
+### Card: Entity Resolution
+- Fuzzy matching algorithms
+- Probabilistic linkage
+- Hedgehog linking
+// - Identity unification across sources
+
+### Card: Graphs
+- Relationship groups (households, hierarchies)
+- Influence networks (pagerank)
+
+### Card: Contextual Enrichment
+- OOTB scoring
+- Feature generation
+- Behavioral pattern detection (anomaly etc)
+
+================================================================================
+## SLIDE 4: dev-use-workflow
+================================================================================
+
+- **Section Tag:** Development × Use Context
+- **Title:** What Users Do
+- **Description:** The analytical lifecycle for building decision logic
+- **Layout:** 3 columns
+- **Mini Matrix:** dev-use-workflow [active]
+
+Serve all users from business users configuring predesigned logic, to Data Scientists with wider range of capabilties. 
+
+### Card: Discovery
+- Identify relevant context
+- Data-driven discovery of decision strategies
+- Rapid prototyping against real data
+
+### Card: Develop
+- Tune out of the box decision logic
+- Agile development and tuning of rules, models and desision flows
+- Accessible tools, Python, notebooks, ML frameworks
+
+### Card: Evaluate & Document
+- Validate against historical data
+- Compare approaches systematically
+- Record objectively measured performance and development decisions. 
+
+### Continuation Hint
+Next: [What We Provide →](#dev-use-capabilities)
+
+================================================================================
+## SLIDE 5: dev-use-capabilities
+================================================================================
+
+- **Section Tag:** Development × Use Context
+- **Title:** What We Provide
+- **Description:** Sandpit capabilities enabling the analytical lifecycle
+- **Layout:** 2 columns
+- **Mini Matrix:** dev-use-workflow [active]
+
+### Card: Temporal Data Views
+- Historical context over multiple resolver runs
+- Point-in-time analysis for any date
+- What-if analysis and backtesting
+
+### Card: Security & Access
+- IT-managed 'good enough' security [tip: Pragmatic security provides less capabilities than dynamic but overcomes the open door approach]
+- Masking / censorship capabilities (PII)
+- Role-based access to sensitive data
+
+### Card: Catalog & Semantic Layer
+- Unified view of entities, graphs, scores
+- Feature store for reusable artifacts
+- Data simplification for development
+
+### Card: Analytical Tooling
+- Open interfaces to native Data Science capabilities
+- Proprietary tools where USP exists, e.g. Graph tooling, sampling strategies
+- Model Monitoring, capture of decision strategy decisions
+
+### Card: All users
+- Accessible tools provide proven analytics capabilities to wider user base 
+- Interfaces provide Quantexa Context to 3rd party AI
+
+================================================================================
+## SLIDE 6: prod-use
+================================================================================
+
+- **Section Tag:** Production × Use Context
+- **Title:** Decide & Act
+- **Description:** Execute decisions with confidence and operational reliability
+- **Layout:** 3 columns
+- **Mini Matrix:** prod-use [active]
+
+### Card: Deployment
+- Promote to production with confidence
+- CI/CD pipelines and scheduling
+- Zero-downtime releases
+
+### Card: Monitor & Feedback
+- Track data freshness and pipeline health
+- Model drift detection and alerting
+- Usage metrics and business impact
+
+### Card: Maintenance & Iteration
+- Performance tuning and optimization
+- Schema evolution handling
+- Continuous improvement from feedback
+
+
+================================================================================
+## SLIDE 7: benefits
+================================================================================
+
+- **Section Tag:** Value Proposition
+- **Title:** Strategic Benefits
+- **Description:** Delivering measurable impact across the organization
+- **Layout:** 3 columns grid
+
+### Benefit: Reduced TCO
+Efficient development reduces total cost of ownership
+
+### Benefit: Faster Time to Value
+Agile development with rapid iteration cycles
+
+### Benefit: Data Scientist Adoption
+Native tooling turns DS teams into advocates
+
+### Benefit: Future-Proof Architecture
+Ready for AI-driven development approaches
+
+### Benefit: Competitive Positioning
+Strong analytics layer versus ML-first platforms
+
+### Benefit: Customer Empowerment
+Reduced barriers for customer-led AI solutions
+
+
+================================================================================
+## SLIDE 7: status and next steps
+================================================================================
+
+- **Section Tag:** Summary
+- **Title:** Current status and next steps
+- **Description:** Existing and planned functionality
+
+### Matrix
+
+| Row | Column | Title | Summary | Links To |
+|-----|--------|-------|---------|----------|
+| Development | Create Context | Configure & Build | Efficient platform configuration maximising quality of context  | dev-create |
+| Development | Use Context | Discover & Develop | Designing decision logic using breadth of approaches: rules, to ML, to AI, to decisions processes | dev-use |
+| Production | Create Context | Enrich & Connect | Transforming raw data into actionable intelligence at scale | prod-create |
+| Production | Use Context | Decide, Act & Measure | Reliable execution of timely decisions at scale| prod-use |
+
+<!--
+================================================================================
+## SLIDE 7: vision
+================================================================================
+
+- **Section Tag:** Summary
+- **Title:** The Vision in Action
+- **Description:** Analytics woven throughout the Quantexa platform
+
+### Vision Pillars
+
+| Pillar | Description |
+|--------|-------------|
+| Visibility | Understand what's happening and why |
+| Control | Configure behavior with precision |
+| Confidence | Validate decisions before deployment |
+| Agility | Adapt quickly to changing requirements |
+
+### Closing Statement
+
+Better context leads to better decisions, which generate better data, enabling even richer context — a virtuous cycle of continuous improvement.
+-->
+
+================================================================================
+================================================================================
+## FORMATTING SPECIFICATION
+================================================================================
+================================================================================
+
+Do not modify this section unless changing the visual design.
+
+---
+
+### Color Palette
+
+| Name | Hex | Usage |
+|------|-----|-------|
+| Deep Purple | #210C33 | Primary background, darkest shade |
+| Brand Purple | #30124B | Headers, nav backgrounds |
+| Mid Purple | #571E8D | Gradients, secondary elements |
+| Accent Purple | #9A58DA | Interactive elements, highlights |
+| Light Purple | #C9A0F0 | Light accents |
+| Teal | #1AE2BF | Primary accent, CTAs, success states |
+| Teal Dark | #15B89C | Teal hover states |
+| White | #FFFFFF | Text on dark backgrounds |
+| Off White | #F7F5FA | Alt backgrounds |
+| Light Gray | #E8E4ED | Borders, dividers |
+
+---
+
+### Typography
+
+- **Font Family:** Inter (Google Fonts), fallback to system sans-serif
+- **Hero Title:** clamp(32px, 4vw, 48px), weight 800, letter-spacing -1px
+- **Section Title (h2):** clamp(28px, 3vw, 40px), weight 700, letter-spacing -0.5px
+- **Card Title (h3):** 18px, weight 700, color Teal
+- **Body Text:** 14px, weight 400, color white at 80% opacity
+- **Italic text (*text*):** Teal color, italic style
+- **Bold text (**text**):** Accent Purple color, weight 600
+- **Section Tag:** 11px, weight 700, uppercase, letter-spacing 2px, color Teal
+- **Tooltip:** 12px, weight 400, normal case
+
+---
+
+### Layout
+
+- **Page Background:** Fixed gradient from Deep Purple (0%) to Brand Purple (40%) to Mid Purple (100%), angle 160deg
+- **Ambient Overlay:** Two radial gradients - Teal at 30% 70% position, Accent Purple at 70% 30% position, both at low opacity
+- **Navigation Bar:** Fixed top, height 64px, background Deep Purple at 95% opacity with 20px blur backdrop
+- **Slide Padding:** 100px top, 60px sides, 60px bottom
+- **Slide Behavior:** Scroll snap mandatory on Y axis
+
+---
+
+### Matrix Slide
+
+- **Matrix Grid:** 3 columns (160px, 1fr, 1fr), gap 4px
+- **Column Headers:** Teal gradient background, Deep Purple text, rounded top corners (12px); tooltip via info icon
+- **Row Headers:** Purple gradient background, white text, rounded left corners (12px); tooltip via info icon
+- **Header Info Icons:** Small "?" circle next to label; hover shows styled tooltip with description (instant, not native title delay); column tooltips appear below, row tooltips appear to the right
+- **Matrix Cells:** Semi-transparent white background (6%), 2px transparent border, 32px padding
+- **Cell Hover:** Teal tinted background (15%), Teal border, slight scale (1.02)
+- **Cell Title:** Teal color, 16px, weight 700
+- **Cell Summary:** White at 70% opacity, 13px
+- **Click Hint:** Bottom right, 10px uppercase, white at 40% opacity
+
+---
+
+### Detail Slides
+
+- **Section Tag:** Teal text, Teal background at 15% opacity, 6px 14px padding, 4px border radius
+- **Header Alignment:** Center
+- **Description:** 16px, white at 70% opacity, max-width 600px, centered
+
+---
+
+### Mini Matrix Navigation
+
+- **Position:** Top right of slides 2-6, 80px from top, 60px from right
+- **Grid:** 3 columns (60px, 80px, 80px), gap 2px
+- **Opacity:** 0.7 default, 1.0 on hover
+- **Headers:** Same gradient as main matrix, 8px font, 6px padding (use "Create" / "Use" for columns, "Dev" / "Prod" for rows)
+- **Cells:** White 10% background, 7px font, 8px padding, 2px transparent border; use Short Title from Mini Matrix Definition
+- **Active Cell:** Teal 25% background, Teal border, Teal text; determined by `[active]` marker on slide metadata
+- **Clickable:** All cells navigate to their Links To target from Mini Matrix Definition
+- **Hidden:** Below 900px viewport width
+
+---
+
+### Cards
+
+- **Background:** White at 6% opacity
+- **Border:** White at 10% opacity, 1px solid
+- **Border Radius:** 16px
+- **Padding:** 32px
+- **Hover Border:** Teal
+- **Hover Background:** White at 10% opacity
+- **Card Title:** Teal, 18px, weight 700, margin-bottom 16px
+
+---
+
+### Bullet Lists
+
+- **Bullet:** 8px circle, Teal fill
+- **Text:** 14px, white at 80% opacity
+- **Spacing:** 12px between items
+- **Bullet Position:** Flex start with 12px gap, bullet margin-top 6px
+
+---
+
+### Inline Tooltips
+
+- **Syntax:** `[tip: tooltip text]` at end of bullet item
+- **Icon:** 14px circle, Teal at 20% background, "?" in Teal, 6px left margin
+- **Popup:** Deep Purple background, white text, 12px font, 220px width
+- **Border:** Teal at 30% opacity
+- **Position:** Above icon, centered, with arrow pointing down
+- **Trigger:** Hover
+
+---
+
+### Benefits Cards
+
+- **Layout:** 3 column grid, 20px gap, max-width 1000px
+- **Card Padding:** 24px
+- **Border Radius:** 12px
+- **Title:** 14px, weight 700, Teal
+- **Description:** 13px, white at 70% opacity
+- **Alignment:** Center text
+
+---
+
+### Vision Cards
+
+- **Layout:** 4 column grid, 20px gap, max-width 900px
+- **Background:** White at 4% opacity
+- **Border:** White at 8% opacity
+- **Padding:** 24px 16px
+- **Title:** 16px, weight 700, Teal
+- **Description:** 13px, white at 70% opacity
+
+---
+
+### Closing Statement Box
+
+- **Background:** Gradient from Teal 10% to Accent Purple 10%
+- **Border:** Teal at 20% opacity, 1px solid
+- **Border Radius:** 12px
+- **Padding:** 24px 32px
+- **Text:** 15px, italic, white
+- **Max Width:** 800px, centered
+
+---
+
+### North Star Quote
+
+- **Position:** Top of matrix slide, before introduction
+- **Background:** Teal at 8% opacity
+- **Border Left:** 4px solid Teal
+- **Border Radius:** 0 12px 12px 0
+- **Padding:** 24px 32px
+- **Margin:** 0 0 32px 0 (bottom margin only)
+- **Quote Text:** 16px, italic, white at 90% opacity
+- **Citation:** 12px, Teal, normal style
+
+---
+
+### Navigation
+
+- **Logo Mark:** 36px square, Teal-to-Purple gradient, 8px border radius, "Q" in white 800 weight
+- **Nav Title:** 16px, weight 600, white
+- **Nav Links:** 12px, weight 500, white at 70% opacity, 8px 12px padding
+- **Active/Hover:** White text, Purple background at 20% opacity
+
+---
+
+### Slide Indicator Dots
+
+- **Position:** Fixed right 24px, vertically centered
+- **Dot Size:** 10px circle
+- **Default:** White at 30% opacity
+- **Active:** Teal, scale 1.3
+- **Hover:** White at 60% opacity
+
+---
+
+### Home Button
+
+- **Position:** Fixed bottom 32px, right 32px
+- **Size:** 56px circle
+- **Background:** Teal-to-Purple gradient
+- **Icon:** White home icon, 24px (SVG path: `M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z`)
+- **Shadow:** Teal glow, 4px blur 20px spread at 30% opacity
+- **Visibility:** Hidden on matrix slide, visible on all others
+- **Hover:** Scale 1.1, increased shadow
+
+---
+
+### Scroll Hint (Matrix Slide Only)
+
+- **Position:** Absolute bottom 32px, centered
+- **Text:** "Scroll to explore", 12px, white at 50% opacity
+- **Icon:** Down chevron, 24px (SVG path: `M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z`)
+- **Animation:** Bounce, 2s infinite
+
+---
+
+### Responsive Breakpoints
+
+| Breakpoint | Changes |
+|------------|---------|
+| ≤ 900px | 2-col and 3-col grids become 1 column |
+| ≤ 800px | Vision grid becomes 2 columns |
+| ≤ 768px | Slide padding reduces to 80px 24px 40px; Matrix column 1 shrinks to 100px; Nav links hidden; Slide indicator hidden |
+| ≤ 600px | Benefits grid becomes 1 column |
+
+---
+
+### Interactive Behavior (JavaScript)
+
+#### Scroll Tracking
+- Use IntersectionObserver with 50% threshold to detect which slide is in view
+- When a slide becomes visible:
+  - Add `active` class to corresponding nav link (matches `href="#slide-id"`)
+  - Add `active` class to corresponding slide indicator dot
+  - Show/hide home button based on whether current slide is `matrix`
+
+#### Navigation
+- All nav links, slide dots, matrix cells, and mini-matrix cells navigate via anchor links
+- Smooth scroll behavior enabled via CSS `scroll-behavior: smooth`
+- Logo mark links to `#matrix`

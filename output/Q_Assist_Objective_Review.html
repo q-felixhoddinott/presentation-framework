@@ -1,0 +1,1159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Q Assist - Agentic AI Objective Review | April 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --deep-purple: #210C33;
+    --brand-purple: #30124B;
+    --mid-purple: #571E8D;
+    --accent-purple: #9A58DA;
+    --light-purple: #C9A0F0;
+    --teal: #1AE2BF;
+    --teal-dark: #15B89C;
+    --amber: #FFC000;
+    --white: #FFFFFF;
+    --off-white: #F7F5FA;
+    --light-gray: #E8E4ED;
+    --text-dark: #210C33;
+    --text-muted: #6B5E7B;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-snap-type: y mandatory;
+  }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: var(--text-dark);
+    background: var(--off-white);
+    overflow-x: hidden;
+  }
+
+  nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    background: rgba(33, 12, 51, 0.92);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(154, 88, 218, 0.2);
+    padding: 0 40px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 700;
+    font-size: 20px;
+    color: var(--white);
+    letter-spacing: -0.3px;
+  }
+
+  .logo-mark {
+    width: 32px;
+    height: 32px;
+    background: linear-gradient(135deg, var(--teal), var(--accent-purple));
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 16px;
+    color: var(--white);
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 8px;
+    list-style: none;
+  }
+
+  .nav-links a {
+    color: rgba(255,255,255,0.7);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 6px 14px;
+    border-radius: 6px;
+    transition: all 0.2s;
+  }
+
+  .nav-links a:hover, .nav-links a.active {
+    color: var(--white);
+    background: rgba(154, 88, 218, 0.2);
+  }
+
+  .slide {
+    min-height: 100vh;
+    scroll-snap-align: start;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 100px 80px 60px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .slide-title-hero {
+    background: linear-gradient(160deg, var(--deep-purple) 0%, var(--brand-purple) 40%, var(--mid-purple) 100%);
+    color: var(--white);
+    text-align: center;
+    position: relative;
+  }
+
+  .slide-title-hero::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle at 30% 70%, rgba(26, 226, 191, 0.08) 0%, transparent 50%),
+                radial-gradient(circle at 70% 30%, rgba(154, 88, 218, 0.1) 0%, transparent 50%);
+    animation: float 20s ease-in-out infinite;
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translate(0, 0) rotate(0deg); }
+    33% { transform: translate(2%, -1%) rotate(1deg); }
+    66% { transform: translate(-1%, 1%) rotate(-0.5deg); }
+  }
+
+  .slide-title-hero .content {
+    position: relative;
+    z-index: 1;
+  }
+
+  .slide-title-hero h1 {
+    font-size: clamp(36px, 5vw, 64px);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -1.5px;
+    margin-bottom: 24px;
+  }
+
+  .slide-title-hero .subtitle {
+    font-size: clamp(20px, 2.5vw, 32px);
+    font-weight: 300;
+    color: var(--teal);
+    letter-spacing: -0.5px;
+  }
+
+  .slide-title-hero .meta {
+    margin-top: 48px;
+    font-size: 14px;
+    color: rgba(255,255,255,0.5);
+    font-weight: 400;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  .slide-divider {
+    background: linear-gradient(135deg, var(--brand-purple), var(--mid-purple));
+    color: var(--white);
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .slide-divider h2 {
+    font-size: clamp(32px, 4vw, 56px);
+    font-weight: 700;
+    letter-spacing: -1px;
+    position: relative;
+  }
+
+  .slide-divider h2::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background: var(--teal);
+    border-radius: 2px;
+    margin: 24px auto 0;
+  }
+
+  .slide-content {
+    background: var(--white);
+  }
+
+  .slide-content.dark {
+    background: var(--deep-purple);
+    color: var(--white);
+  }
+
+  .slide-content.alt {
+    background: var(--off-white);
+  }
+
+  .slide-header {
+    margin-bottom: 48px;
+  }
+
+  .slide-header h2 {
+    font-size: clamp(28px, 3vw, 42px);
+    font-weight: 700;
+    color: var(--brand-purple);
+    letter-spacing: -0.8px;
+    line-height: 1.2;
+  }
+
+  .dark .slide-header h2 {
+    color: var(--white);
+  }
+
+  .section-tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--teal);
+    margin-bottom: 12px;
+    padding: 4px 12px;
+    background: rgba(26, 226, 191, 0.1);
+    border-radius: 4px;
+  }
+
+  .card-grid {
+    display: grid;
+    gap: 24px;
+  }
+
+  .card-grid.cols-2 { grid-template-columns: repeat(2, 1fr); }
+  .card-grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
+  .card-grid.cols-4 { grid-template-columns: repeat(4, 1fr); }
+
+  .card {
+    background: var(--white);
+    border: 1px solid var(--light-gray);
+    border-radius: 16px;
+    padding: 32px;
+    position: relative;
+    transition: all 0.3s;
+  }
+
+  .card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 32px rgba(33, 12, 51, 0.08);
+    border-color: var(--accent-purple);
+  }
+
+  .dark .card {
+    background: rgba(255,255,255,0.06);
+    border-color: rgba(255,255,255,0.1);
+  }
+
+  .dark .card:hover {
+    background: rgba(255,255,255,0.1);
+    border-color: var(--accent-purple);
+  }
+
+  .alt .card {
+    background: var(--white);
+  }
+
+  .card h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--accent-purple);
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .dark .card h3 {
+    color: var(--teal);
+  }
+
+  .card ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .card ul li {
+    font-size: 14px;
+    line-height: 1.6;
+    padding: 6px 0;
+    padding-left: 20px;
+    position: relative;
+    color: var(--text-dark);
+  }
+
+  .dark .card ul li {
+    color: rgba(255,255,255,0.85);
+  }
+
+  .card ul li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 13px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--teal);
+  }
+
+  .tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 8px;
+    border-radius: 4px;
+    background: rgba(154, 88, 218, 0.1);
+    color: var(--accent-purple);
+    margin-right: 4px;
+  }
+
+  .dark .tag {
+    background: rgba(26, 226, 191, 0.15);
+    color: var(--teal);
+  }
+
+  .strategy-statement {
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 60px 0;
+  }
+
+  .strategy-statement .label {
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: var(--teal);
+    margin-bottom: 24px;
+  }
+
+  .strategy-statement p {
+    font-size: clamp(22px, 2.8vw, 34px);
+    font-weight: 300;
+    line-height: 1.5;
+    color: var(--white);
+  }
+
+  .strategy-statement p strong {
+    font-weight: 700;
+    color: var(--teal);
+  }
+
+  .product-box {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 16px;
+    padding: 32px;
+  }
+
+  .product-box h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 8px;
+  }
+
+  .product-box .desc {
+    font-size: 14px;
+    color: rgba(255,255,255,0.6);
+    margin-bottom: 20px;
+    line-height: 1.5;
+  }
+
+  .product-box ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .product-box ul li {
+    font-size: 14px;
+    color: rgba(255,255,255,0.85);
+    padding: 6px 0;
+    padding-left: 16px;
+    position: relative;
+  }
+
+  .product-box ul li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 12px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--teal);
+  }
+
+  .questions-list {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .question-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--light-gray);
+  }
+
+  .question-item:last-child { border-bottom: none; }
+
+  .question-num {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    background: linear-gradient(135deg, var(--accent-purple), var(--mid-purple));
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--white);
+  }
+
+  .question-item p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--text-dark);
+  }
+
+  .agenda-items {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  .agenda-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 28px;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 12px;
+    transition: all 0.3s;
+  }
+
+  .agenda-item:hover {
+    background: rgba(255,255,255,0.1);
+    border-color: var(--teal);
+    transform: translateX(4px);
+  }
+
+  .agenda-num {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 16px;
+    color: var(--deep-purple);
+  }
+
+  .agenda-item span {
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--white);
+  }
+
+  .metrics-bar {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 40px;
+  }
+
+  .metric {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 16px 24px;
+    background: linear-gradient(135deg, rgba(26, 226, 191, 0.08), rgba(26, 226, 191, 0.02));
+    border: 1px solid rgba(26, 226, 191, 0.15);
+    border-radius: 12px;
+  }
+
+  .metric .value {
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--teal-dark);
+    letter-spacing: -0.5px;
+  }
+
+  .metric .label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  .page-num {
+    position: absolute;
+    bottom: 24px;
+    right: 40px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    opacity: 0.5;
+  }
+
+  .dark .page-num { color: rgba(255,255,255,0.3); }
+
+  .pillar {
+    border-radius: 16px;
+    padding: 28px;
+    border-top: 4px solid var(--accent-purple);
+    background: rgba(255,255,255,0.05);
+    border-left: 1px solid rgba(255,255,255,0.08);
+    border-right: 1px solid rgba(255,255,255,0.08);
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+
+  .pillar h4 {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--teal);
+    margin-bottom: 16px;
+    line-height: 1.4;
+  }
+
+  .pillar ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .pillar ul li {
+    font-size: 13px;
+    color: rgba(255,255,255,0.8);
+    padding: 6px 0;
+    line-height: 1.5;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+  }
+
+  .pillar ul li:last-child { border-bottom: none; }
+
+  .pb-status {
+    display: inline-block;
+    font-size: 9px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 2px 7px;
+    border-radius: 3px;
+    margin-left: 6px;
+    vertical-align: middle;
+  }
+
+  .pb-done { background: rgba(26, 226, 191, 0.15); color: var(--teal-dark); }
+  .pb-dev { background: rgba(154, 88, 218, 0.15); color: var(--mid-purple); }
+  .pb-req { background: rgba(255, 192, 0, 0.15); color: #B8860B; }
+  .pb-plan { background: rgba(107, 94, 123, 0.12); color: var(--text-muted); }
+  .pb-scope { background: rgba(107, 94, 123, 0.08); color: var(--text-muted); }
+
+  .dark .pb-done { background: rgba(26, 226, 191, 0.2); color: var(--teal); }
+  .dark .pb-dev { background: rgba(154, 88, 218, 0.25); color: var(--light-purple); }
+  .dark .pb-req { background: rgba(255, 192, 0, 0.2); color: var(--amber); }
+  .dark .pb-plan { background: rgba(255,255,255,0.1); color: rgba(255,255,255,0.5); }
+
+  .pb-legend {
+    display: flex;
+    gap: 16px;
+    margin-top: 24px;
+    flex-wrap: wrap;
+    font-size: 11px;
+    color: var(--text-muted);
+  }
+
+  .dark .pb-legend { color: rgba(255,255,255,0.4); }
+  .pb-legend span { display: flex; align-items: center; gap: 4px; }
+
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @media (max-width: 1024px) {
+    .slide { padding: 100px 40px 40px; }
+    .card-grid.cols-3, .card-grid.cols-4 { grid-template-columns: repeat(2, 1fr); }
+    [style*="repeat(5"] { grid-template-columns: repeat(2, 1fr) !important; }
+  }
+
+  @media (max-width: 768px) {
+    .slide { padding: 80px 24px 32px; }
+    .card-grid.cols-2, .card-grid.cols-3, .card-grid.cols-4 { grid-template-columns: 1fr; }
+    .metrics-bar { flex-direction: column; }
+    .nav-links { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">
+    <div class="logo-mark">Q</div>
+    Q AI Objective Review Session
+  </div>
+  <ul class="nav-links">
+    <li><a href="#agenda">Agenda</a></li>
+    <li><a href="#products">Products</a></li>
+    <li><a href="#q1-review">Q1 Review</a></li>
+    <li><a href="#q2-roadmap">Q2 Roadmap</a></li>
+    <li><a href="#strategy">Strategy</a></li>
+    <li><a href="#questions">Questions</a></li>
+  </ul>
+</nav>
+
+<section class="slide slide-title-hero" id="title">
+  <div class="content">
+    <h1>Agentic AI<br>Objective Review Session</h1>
+    <div class="subtitle">April 2026</div>
+    <div class="meta">Quantexa &mdash; Q AI Products</div>
+  </div>
+  <div class="page-num">01</div>
+</section>
+
+<section class="slide slide-divider" id="agenda">
+  <div>
+    <h2>Agenda</h2>
+    <div class="agenda-items" style="margin-top:48px;">
+      <div class="agenda-item">
+        <div class="agenda-num">1</div>
+        <span>Q1 2026 Review</span>
+      </div>
+      <div class="agenda-item">
+        <div class="agenda-num">2</div>
+        <span>Q2 2026 Enablement, Commercial &amp; Engineering Plans</span>
+      </div>
+      <div class="agenda-item">
+        <div class="agenda-num">3</div>
+        <span>Strategic Roadmap &amp; Vision Discussion</span>
+      </div>
+    </div>
+  </div>
+  <div class="page-num" style="color:rgba(255,255,255,0.3)">02</div>
+</section>
+
+<section class="slide slide-content dark" id="products">
+  <div class="slide-header">
+    <div class="section-tag">Product Portfolio</div>
+    <h2>Q AI Products</h2>
+  </div>
+
+  <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:32px;max-width:1200px;margin:0 auto;">
+    <div class="product-box">
+      <h3>Q Assist Copilot</h3>
+      <div class="desc">Context-aware AI assistant embedded in Quantexa investigation workflows</div>
+      <ul>
+        <li>Natural language querying of data and insights</li>
+        <li>Research and investigation augmentation</li>
+        <li>Report generation</li>
+      </ul>
+    </div>
+
+    <div class="product-box">
+      <h3>Q Assist Workspace</h3>
+      <div class="desc">Standalone agentic environment for data exploration and analysis</div>
+      <ul>
+        <li>Open-ended data exploration</li>
+        <li>Multi-tool agent orchestration</li>
+        <li>Prompt management</li>
+      </ul>
+    </div>
+
+    <div class="product-box">
+      <h3>Agent Gateway</h3>
+      <div class="desc">The contextual foundation for decision-ready agentic systems</div>
+      <ul>
+        <li>Quantexa MCP Server</li>
+        <li>Contextual RAG</li>
+      </ul>
+    </div>
+  </div>
+  <div class="page-num">03</div>
+</section>
+
+<section class="slide slide-divider" id="q1-review">
+  <h2>Progress &amp; Outcomes<br><span style="color:var(--teal);font-weight:300;">Q1 2026</span></h2>
+  <div class="page-num" style="color:rgba(255,255,255,0.3)">04</div>
+</section>
+
+<section class="slide slide-content alt" id="q1-commercial">
+  <div class="slide-header">
+    <div class="section-tag">Q1 2026 Review</div>
+    <h2>Commercial, Enablement, Feedback &amp; Adoption</h2>
+  </div>
+
+  <div class="metrics-bar">
+    <div class="metric">
+      <span class="value">44</span>
+      <span class="label">Opportunities</span>
+    </div>
+    <div class="metric">
+      <span class="value">&pound;18.1M</span>
+      <span class="label">Weighted Pipeline</span>
+    </div>
+  </div>
+
+  <div class="card-grid cols-3">
+    <div class="card">
+      <h3>Deal Closure &amp; POCs <span class="tag" style="font-size:10px;font-weight:700;background:rgba(26,226,191,0.15);color:var(--teal-dark);vertical-align:middle;">Q4</span></h3>
+      <ul>
+        <li>Coca-Cola</li>
+        <li>Qatar MOI</li>
+        <li>Danske</li>
+        <li>Morgan Stanley</li>
+        <li>BT (POC)</li>
+        <li>44 opportunities &amp; GBP 18.1M weighted pipeline</li>
+      </ul>
+      <h3 style="margin-top:24px;">Signed Deals <span class="tag" style="font-size:10px;font-weight:700;background:rgba(26,226,191,0.15);color:var(--teal-dark);vertical-align:middle;">Q3</span></h3>
+      <ul>
+        <li>Moodys <span class="tag">Agent Gateway</span></li>
+        <li>KPMG <span class="tag">Agent Gateway</span></li>
+        <li>Natwest <span class="tag">Agent Gateway</span></li>
+        <li>RBC <span class="tag">Workspace</span><span class="tag">Agent Gateway</span></li>
+        <li>PWC <span class="tag">Agent Gateway</span></li>
+        <li>US &amp; UK Gov <span class="tag">Copilot</span><span class="tag">Workspace</span></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Adoption &amp; Feedback</h3>
+      <h3 style="font-size:14px;margin-top:16px;margin-bottom:8px;">HSBC</h3>
+      <ul>
+        <li>Handover to HSBC team expected in May with positive feedback from project team tests</li>
+        <li>Flexible explorer aggregations &amp; sub-aggregations identified as a limitation</li>
+      </ul>
+      <h3 style="font-size:14px;margin-top:20px;margin-bottom:8px;">Islay</h3>
+      <ul>
+        <li>Investigators actively using Q Assist Copilot</li>
+        <li><strong>5 bugs raised, all triaged:</strong> enter-key expansion conflict, failed-response chat lock, inconsistent loading UI, error correlation delay, 2.8.9 panel error &mdash; fixes shipped or workarounds in place</li>
+        <li><strong>Response quality:</strong> hallucinations on graph traversal &amp; document attribution &mdash; addressed via improved graph data representation</li>
+        <li><strong>Error messaging:</strong> timeouts vs context-window errors indistinguishable &mdash; better error differentiation delivered</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Enablement</h3>
+      <ul>
+        <li>GTM Questionnaire</li>
+        <li>Slack users community launched (#qassist-users)</li>
+      </ul>
+      <h3 style="margin-top:24px;">AI Lead Engagement</h3>
+      <ul>
+        <li><strong>David Rice (COO, HSBC)</strong></li>
+        <li><strong>Anuj Solanki (Head of Enterprise AI, Macquarie Group)</strong> &mdash; first bank globally to adopt Gemini Enterprise for all staff; heavy self-build culture across 5 pillars (call centre deflection, lending origination, wealth sales triggers, AML/fraud, AI-driven dev); 3+ year journey targeting 20-30% call deflection &amp; 60-70% efficiency in home loan processing; advice to Q: differentiate on IP not tooling &mdash; "tech and MCP everyone has, value is in the agent use case itself"</li>
+        <li><strong>Thorsten Neumann (Head of AI Research, SCB)</strong> &mdash; early-stage agentic journey; evaluating IBM, Databricks &amp; open frameworks (LangFlow, n8n, AWS Agents); sceptical on MCP security model; priority spend on making legacy systems API-ready over orchestration; potential Q AI interest in KYC/adverse media screening &amp; credit assessment automation</li>
+        <li><strong>Paul Beresford (CIO, Barclays)</strong> &mdash; mature AI stack on AWS Bedrock with own LLM system; active use cases in CDD, knowledge base (700-page policy docs) &amp; Pega workflow; ML already removing 40% TM false positives &amp; replacing Actimize rule-based approach; 400 headcount reduction via ML; champion/challenger compliance model running in parallel before cutover</li>
+      </ul>
+    </div>
+  </div>
+  <div class="page-num">05</div>
+</section>
+
+<section class="slide slide-content" id="q1-engineering">
+  <div class="slide-header">
+    <div class="section-tag">Q1 2026 Review</div>
+    <h2>Product Enhancements</h2>
+  </div>
+
+  <div class="card-grid cols-2">
+    <div class="card">
+      <h3>Enable Deeper, More Context-Aware Insights with Gen AI</h3>
+      <ul>
+        <li><span class="tag">Workspace</span><span class="tag">Gateway</span> Graph Tool <span class="pb-status pb-done">Done</span> &mdash; generates JavaScript queries against graph, document sources &amp; scoring data, enabling Q Assist to answer structural and arithmetic questions (e.g. counting entities with specific attributes) that LLMs previously couldn&rsquo;t handle</li>
+        <li><span class="tag">Workspace</span><span class="tag">Gateway</span> Elastic Tool <span class="pb-status pb-done">Done</span> &mdash; allows the LLM to send direct Elasticsearch queries, bypassing Explorer aggregation limitations (especially sub-aggregations) for more flexible, complex data querying</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Best in Class User Experience for Interaction with Agentic AI</h3>
+      <ul>
+        <li><span class="tag">Copilot</span> Reasoning messages &amp; simplified responses <span class="pb-status pb-done">Done</span></li>
+        <li><span class="tag">Workspace</span> Open Investigations from Q Assist Workspace <span class="pb-status pb-done">Done</span></li>
+        <li><span class="tag">Copilot</span><span class="tag">Workspace</span> Resource Viewer interaction with responses <span class="pb-status pb-done">Done</span></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Enhance Reliability and Building User Trust in Agentic AI Outputs</h3>
+      <ul>
+        <li><span class="tag">All</span> OpenAI API format (2.9 breaking change) <span class="pb-status pb-done">Done</span></li>
+        <li><span class="tag">All</span> Improved, enlarged set of evals <span class="pb-status pb-done">Done</span></li>
+        <li><span class="tag">All</span> Q Assist deployed on Trials Platform <span class="pb-status pb-done">Done</span></li>
+        <li><span class="tag">All</span> Testing with Mistral <span class="pb-status pb-done">Done</span></li>
+        <li><span class="tag">All</span> Token Counts in UI <span class="pb-status pb-done">Done</span></li>
+        <li><span class="tag">All</span> Simplified reasoning for non-tech users <span class="pb-status pb-done">Done</span></li>
+        <li><span class="tag">Copilot</span> Rearchitect to use tool calling <span class="pb-status pb-done">Done</span></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Pioneering the Future of Decision Intelligence with Agentic AI</h3>
+      <ul>
+        <li><span class="tag">Workspace</span> Configurable Task Agents (demoed at Quancon) <span class="pb-status pb-done">Done</span> &mdash; ability to create and maintain multiple agents with distinct personas, tone and behaviour via UI, replacing the single OOTB system prompt to support varied use cases and demo scenarios</li>
+      </ul>
+    </div>
+  </div>
+  <div class="pb-legend">
+    <span><span class="pb-status pb-done">Done</span> Completed</span>
+    <span>Source: Productboard</span>
+  </div>
+  <div class="page-num">06</div>
+</section>
+
+<section class="slide slide-divider" id="q2-roadmap">
+  <h2>Roadmap<br><span style="color:var(--teal);font-weight:300;">Q2 2026</span></h2>
+  <div class="page-num" style="color:rgba(255,255,255,0.3)">07</div>
+</section>
+
+<section class="slide slide-content alt" id="q2-survey" style="padding-top:80px;">
+  <div class="slide-header">
+    <div class="section-tag">GTM Enablement Survey &mdash; 35 Respondents, March 2026</div>
+    <h2>Key Findings: GTM Readiness &amp; Enablement</h2>
+  </div>
+
+  <div class="metrics-bar" style="flex-wrap:wrap;">
+    <div class="metric">
+      <span class="value">69%</span>
+      <span class="label">Course Completed</span>
+    </div>
+    <div class="metric">
+      <span class="value">77%</span>
+      <span class="label">FAQs Read</span>
+    </div>
+    <div class="metric">
+      <span class="value">74%</span>
+      <span class="label">"AI is Differentiator"</span>
+    </div>
+    <div class="metric">
+      <span class="value">49%</span>
+      <span class="label">5+ AI Meetings</span>
+    </div>
+    <div class="metric">
+      <span class="value">100%</span>
+      <span class="label">"Lead with DI"</span>
+    </div>
+  </div>
+
+  <div class="card-grid cols-2" style="margin-top:16px;">
+    <div class="card">
+      <h3>Product Confidence</h3>
+      <ul>
+        <li>Q Assist Copilot: <strong>3.86/5</strong> <span class="pb-status pb-done">Strong</span></li>
+        <li>Q Assist Workspace: <strong>3.37/5</strong> <span class="pb-status pb-dev">Moderate</span></li>
+        <li>Agent Gateway: <strong>3.26/5</strong> <span class="pb-status pb-req">Needs Focus</span> &mdash; 54% at Neutral or below</li>
+      </ul>
+      <div style="margin-top:16px;padding:12px 16px;background:rgba(255,192,0,0.08);border-left:3px solid var(--amber);border-radius:0 8px 8px 0;font-size:13px;color:var(--text-dark);">
+        <strong style="color:#B8860B;">Key Gap:</strong> Agent Gateway has lowest confidence &mdash; needs simplified "so-what" narrative for executive conversations and a more flexible, compelling demo to showcase real-world value
+      </div>
+    </div>
+    <div class="card">
+      <h3>Top GTM Priorities (Ranked)</h3>
+      <ul>
+        <li><strong>#1</strong> Competitive positioning for CDO/CIO conversations <span style="font-size:12px;color:var(--text-muted);">(51% ranked first)</span></li>
+        <li><strong>#2</strong> How to sell the value of Q AI to enterprises <span style="font-size:12px;color:var(--text-muted);">(40% ranked first)</span></li>
+        <li><strong>#3</strong> Target personas &amp; how to sell to them</li>
+        <li><strong>#4</strong> Expanded FAQs for objection handling</li>
+        <li><strong>#5</strong> Pricing guidance for customers</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Strategic Alignment</h3>
+      <ul>
+        <li><strong>100%</strong> agree: lead with Decision Intelligence, position AI as enhancement</li>
+        <li><strong>74%</strong> see Q AI as a real differentiator</li>
+        <li><strong>26%</strong> strongly disagree &mdash; view AI as "table stakes"; true differentiator is contextual data &amp; ER</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>What the Team is Saying</h3>
+      <ul style="list-style:none;padding:0;">
+        <li style="padding:8px 0;border-bottom:1px solid var(--light-gray);font-style:italic;font-size:13px;padding-left:0;">"Context is our differentiator. An LLM copilot and MCP server are rapidly becoming table stakes."</li>
+        <li style="padding:8px 0;border-bottom:1px solid var(--light-gray);font-style:italic;font-size:13px;padding-left:0;">"Agent Gateway concept needs simplifying, with a 'so-what' for the wider AI market conversation."</li>
+        <li style="padding:8px 0;font-style:italic;font-size:13px;padding-left:0;">"We need to get better at demonstrating ROI-based value... people don't understand the value of it."</li>
+      </ul>
+    </div>
+  </div>
+  <div class="page-num">08</div>
+</section>
+
+<section class="slide slide-content dark" id="q2-pillars" style="padding-top:80px;">
+  <div class="slide-header" style="text-align:center;margin-bottom:40px;">
+    <div class="section-tag">Q2 2026 Roadmap</div>
+    <h2 style="font-size:28px;">Five Initiatives Driving Q2</h2>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:16px;max-width:1200px;margin:0 auto;">
+    <div class="pillar">
+      <h4>Q Assist x Workflow</h4>
+      <p style="font-size:13px;color:rgba(255,255,255,0.7);line-height:1.5;">Embedding AI-driven assistance directly into case management workflows</p>
+    </div>
+    <div class="pillar">
+      <h4>Enable Deeper, More Context-Aware Insights with Gen AI</h4>
+      <p style="font-size:13px;color:rgba(255,255,255,0.7);line-height:1.5;">Expanding the breadth and depth of data accessible to AI agents</p>
+    </div>
+    <div class="pillar">
+      <h4>Best in Class User Experience for Interaction with Agentic AI</h4>
+      <p style="font-size:13px;color:rgba(255,255,255,0.7);line-height:1.5;">Refining the user experience for seamless interaction with AI capabilities</p>
+    </div>
+    <div class="pillar">
+      <h4>Enhance Reliability and Building User Trust in Agentic AI Outputs</h4>
+      <p style="font-size:13px;color:rgba(255,255,255,0.7);line-height:1.5;">Strengthening evaluation, testing, and model support for enterprise confidence</p>
+    </div>
+    <div class="pillar">
+      <h4>Pioneering the Future of Decision Intelligence with Agentic AI</h4>
+      <p style="font-size:13px;color:rgba(255,255,255,0.7);line-height:1.5;">Pushing the boundary of what agents can do on the Quantexa platform</p>
+    </div>
+  </div>
+  <div class="page-num">08b</div>
+</section>
+
+<section class="slide slide-content" id="q2-engineering">
+  <div class="slide-header">
+    <div class="section-tag">Q2 2026 Roadmap</div>
+    <h2>Product Enhancements</h2>
+  </div>
+
+  <div class="card-grid cols-3">
+    <div class="card">
+      <h3>Q Assist x Workflow</h3>
+      <p style="font-size:13px;color:var(--text-muted);margin-bottom:16px;line-height:1.5;">Seamless integration of Q Assist into Workflow &mdash; enabling investigators to reason over full case context (scores, network, transactions, linked parties, prior cases) and auto-generate narratives and SAR reports, delivering the efficiency gains promised by Q Cloud AML and the Platform workflow offering.</p>
+      <ul>
+        <li><span class="tag">Copilot</span> Q Assist x Workflow <span class="pb-status pb-dev">In Dev</span></li>
+        <li><span class="tag">Copilot</span> Pre-generated Case Summaries <span class="pb-status pb-dev">In Dev</span></li>
+        <li><span class="tag">Copilot</span> Reasoning with Context of Work Items <span class="pb-status pb-dev">In Dev</span></li>
+        <li><span class="tag">Copilot</span> Q Assist Panel as Tab in Case Overview <span class="pb-status pb-req">In Req</span></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Enable Deeper, More Context-Aware Insights with Gen AI</h3>
+      <ul>
+        <li><span class="tag">Copilot</span><span class="tag">Workspace</span> Entity Lab Context <span class="pb-status pb-plan">Planned</span> &mdash; gives Q Assist visibility into entity resolution decisions, enabling users to ask why records were matched or not and explore data quality through natural language</li>
+        <li><span class="tag">Workspace</span><span class="tag">Gateway</span> Batch Data Querying <span class="pb-status pb-scope">Scoping</span> &mdash; unlocks complex cross-dataset queries (e.g. joins, multi-hop patterns) that aren&rsquo;t possible through application-tier APIs alone, enabling deeper investigative questions directly through Q Assist</li>
+        <li><span class="tag">Copilot</span> Graph Tool in Copilot <span class="pb-status pb-scope">Scoping</span></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Best in Class User Experience for Interaction with Agentic AI</h3>
+      <ul>
+        <li><span class="tag">Workspace</span> Resource Viewer Side Panel <span class="pb-status pb-plan">Planned</span></li>
+        <li><span class="tag">Copilot</span><span class="tag">Workspace</span> Prompt Library UI/UX improvements <span class="pb-status pb-plan">Planned</span></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Enhance Reliability and Building User Trust in Agentic AI Outputs</h3>
+      <ul>
+        <li><span class="tag">All</span> Introduce Evals to Trials Data</li>
+        <li><span class="tag">All</span> Research: feedback loop into system prompt from Evals</li>
+        <li><span class="tag">All</span> LLM Testing: Llama <span class="pb-status pb-plan">Planned</span></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Pioneering the Future of Decision Intelligence with Agentic AI</h3>
+      <ul>
+        <li>UI-based configuration of OOTB Agent / System Prompt <span class="pb-status pb-scope">Scoping</span></li>
+        <li>Research: testing LLMs with tool calling vs Agent Harnesses</li>
+      </ul>
+    </div>
+  </div>
+  <div class="pb-legend">
+    <span><span class="pb-status pb-dev">In Dev</span> In Development</span>
+    <span><span class="pb-status pb-req">In Req</span> In Requirements</span>
+    <span><span class="pb-status pb-plan">Planned</span> Planned</span>
+    <span><span class="pb-status pb-scope">Scoping</span> Scoping</span>
+    <span>Source: Productboard</span>
+  </div>
+  <div class="page-num">09</div>
+</section>
+
+<section class="slide slide-divider" id="strategy">
+  <h2>Strategic Roadmap<br><span style="color:var(--teal);font-weight:300;">+ Open Questions</span></h2>
+  <div class="page-num" style="color:rgba(255,255,255,0.3)">10</div>
+</section>
+
+<section class="slide slide-content dark" id="strategy-statement" style="justify-content:center;align-items:center;">
+  <div class="strategy-statement">
+    <div class="label">Q AI Strategy</div>
+    <p><strong>Expose our platform as the trusted context layer for enterprise AI</strong>, providing agents seamless access to our unique data and insights for automated and intelligent decision-making.</p>
+  </div>
+  <div class="page-num">11</div>
+</section>
+
+<section class="slide slide-content alt" id="strategy-pivot" style="padding-top:80px;">
+  <div class="slide-header">
+    <div class="section-tag">Strategic Direction</div>
+    <h2>The Case for a Horizontal, Platform-First Strategy</h2>
+  </div>
+
+  <div class="questions-list" style="max-width:1000px;">
+    <div class="question-item">
+      <div class="question-num" style="background:linear-gradient(135deg, var(--teal), var(--teal-dark));">1</div>
+      <p><strong>Industry peers are pivoting to platform-as-infrastructure.</strong> Salesforce has launched "Headless 360", turning its entire platform into headless infrastructure for AI agents &mdash; decoupling data, logic and APIs from the UI. Palantir has pivoted from Gotham and Foundry to AIP, a horizontal AI platform exposing their data ontology as infrastructure for customer-built agents and LLMs &mdash; a model strikingly similar to Quantexa&rsquo;s context layer thesis. This signals a market-wide shift from vertical solutions to horizontal, agent-ready platforms.</p>
+    </div>
+    <div class="question-item">
+      <div class="question-num" style="background:linear-gradient(135deg, var(--teal), var(--teal-dark));">2</div>
+      <p><strong>The pace of AI evolution demands architectural flexibility.</strong> The velocity of change in LLMs, agentic frameworks and enterprise AI adoption makes it unsustainable to invest in tightly coupled, solution-specific AI features. A platform approach ensures we remain relevant regardless of how the tooling landscape shifts.</p>
+    </div>
+    <div class="question-item">
+      <div class="question-num" style="background:linear-gradient(135deg, var(--teal), var(--teal-dark));">3</div>
+      <p><strong>Our differentiation is in data and context, not the UI layer.</strong> AI Lead interviews reinforce this &mdash; Macquarie, SCB and Barclays are all building their own agent orchestration. What they cannot easily replicate is Quantexa&rsquo;s entity resolution, graph context and scoring. The platform strategy exposes this IP where it matters most.</p>
+    </div>
+    <div class="question-item">
+      <div class="question-num" style="background:linear-gradient(135deg, var(--teal), var(--teal-dark));">4</div>
+      <p><strong>Agent Gateway is the vehicle for this pivot.</strong> By positioning Agent Gateway as the horizontal context layer &mdash; via MCP, APIs and contextual RAG &mdash; we enable customers to consume Quantexa&rsquo;s intelligence within the agentic frameworks they are already deploying, such as Azure AI Foundry, Agentbricks and Gemini Enterprise. Q Assist Copilot and Workspace serve as solution accelerators.</p>
+    </div>
+    <div class="question-item">
+      <div class="question-num" style="background:linear-gradient(135deg, var(--teal), var(--teal-dark));">5</div>
+      <p><strong>Contributing factor: Scale Pillar reinforces this direction.</strong> The company is driving toward config-driven setup, solution accelerators and a productised commercial model &mdash; selling the same thing multiple times. Targets of 70% faster POCs and implementations, proving in under 1 month, and full deployment in under 6 months all demand composable, API-driven capabilities. Packaging lighter, shared-component versions of Q to increase TAM aligns naturally with the horizontal platform thesis.</p>
+    </div>
+  </div>
+  <div class="page-num">11b</div>
+</section>
+
+<section class="slide slide-content dark" id="strategy-implications" style="padding-top:80px;">
+  <div class="slide-header">
+    <div class="section-tag">Strategic Direction</div>
+    <h2>Practical Implications of the Platform Pivot</h2>
+  </div>
+
+  <div class="card-grid cols-2" style="max-width:1100px;margin:0 auto;">
+    <div class="card">
+      <h3>Limit New Feature Investment in Copilot &amp; Workspace</h3>
+      <ul>
+        <li>Shift Copilot &amp; Workspace to maintenance and stability mode &mdash; no major new feature development</li>
+        <li>Position both as solution accelerators for Agent Gateway</li>
+        <li>Redirect freed engineering capacity toward platform capabilities and Agent Gateway tooling</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Platform-First Messaging</h3>
+      <ul>
+        <li>Lead GTM narrative with Quantexa as the trusted context layer for enterprise AI, not an AI copilot vendor</li>
+        <li>Reframe competitive positioning around data, ER and graph IP &mdash; not the UI or chat experience</li>
+        <li>Align marketing, SE enablement and analyst relations around the platform story</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Pricing &amp; Commercial Packaging</h3>
+      <ul>
+        <li>Evolve from per-seat solution licensing toward platform consumption or API-based pricing for Agent Gateway</li>
+        <li>Define packaging tiers that reflect platform usage (data volume, API calls, agent connections)</li>
+        <li>Maintain solution bundles (Copilot + Workspace) as entry-point SKUs for customers not yet building their own agents</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Co-Innovation with Partners as Channel to Growth</h3>
+      <ul>
+        <li>Enable SI and technology partners to build on Agent Gateway &mdash; their implementations become our distribution</li>
+        <li>Pursue co-development with forward-leaning customers (e.g. AI Lead engagements) to validate platform use cases</li>
+        <li>Build a partner ecosystem that scales revenue without proportional growth in PS headcount</li>
+      </ul>
+    </div>
+  </div>
+  <div class="page-num">11c</div>
+</section>
+
+<section class="slide slide-content" id="questions">
+  <div class="slide-header">
+    <div class="section-tag">Discussion</div>
+    <h2>Open Questions / Challenges</h2>
+  </div>
+
+  <div class="questions-list">
+    <div class="question-item">
+      <div class="question-num">1</div>
+      <p><strong>Redefining success criteria for Q AI.</strong> Previous KPIs centred on product adoption and ARR across Copilot, Workspace and Agent Gateway. A platform pivot likely demands a different set of measures &mdash; e.g. API consumption, number of partner-built integrations, platform-influenced deal value. What does "good" look like under the new strategy?</p>
+    </div>
+    <div class="question-item">
+      <div class="question-num">2</div>
+      <p><strong>Copilot &amp; Workspace investment horizon.</strong> If Agent Gateway becomes the primary platform offering, when do Copilot &amp; Workspace transition to maintenance-only investment? <strong style="color:var(--amber);">Blocker:</strong> to proceed with this analysis need detailed pipeline breakdown by product line.</p>
+    </div>
+    <div class="question-item">
+      <div class="question-num">3</div>
+      <p><strong>Why buy not build Q AI?</strong> AI Leads at Macquarie, SCB and Barclays are all self-building agent orchestration. If customers can stand up their own agents, what is the defensible value proposition &mdash; and what are the implications for licensing and pricing?</p>
+    </div>
+    <div class="question-item">
+      <div class="question-num">4</div>
+      <p><strong>Impact on Solutions if we pursue a horizontal platform play.</strong> How does the pivot affect Solutions positioning, build strategy and the role of vertical solution accelerators?</p>
+    </div>
+    <div class="question-item">
+      <div class="question-num">5</div>
+      <p><strong>Model support burden.</strong> Supporting Q Assist across a growing number of compatible models (OpenAI, Anthropic, Mistral, Llama) creates significant overhead in testing, tuning and maintenance. How do we balance customer demand for model choice with the engineering cost of multi-model support?</p>
+    </div>
+    <div class="question-item">
+      <div class="question-num">6</div>
+      <p><strong>Demo Strategy:</strong> Call to action for SOs, SEs &amp; TAP to define the agents they want configured into the banking demo using the new Configurable Task Agents capability. Need a more flexible Agent Gateway demo to close the GTM confidence gap (3.26/5). Is Claude Cowork a viable demo vehicle in addition to the Agentbricks-based demo?</p>
+    </div>
+  </div>
+  <div class="page-num">13</div>
+</section>
+
+<footer style="background:var(--deep-purple);padding:40px 80px;text-align:center;">
+  <div style="display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:16px;">
+    <div class="logo-mark" style="width:28px;height:28px;border-radius:7px;font-size:14px;">Q</div>
+    <span style="font-size:16px;font-weight:700;color:white;">Quantexa</span>
+  </div>
+  <p style="font-size:13px;color:rgba(255,255,255,0.4);">Agentic AI Objective Review &mdash; April 2026 &mdash; Confidential</p>
+</footer>
+
+<script>
+const sections = document.querySelectorAll('.slide');
+const navLinks = document.querySelectorAll('.nav-links a');
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      const id = entry.target.id;
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === '#' + id) {
+          link.classList.add('active');
+        }
+      });
+    }
+  });
+}, { threshold: 0.3 });
+
+sections.forEach(section => {
+  if (section.id) observer.observe(section);
+});
+
+const cards = document.querySelectorAll('.card, .proposal-card, .question-item, .pillar');
+const cardObserver = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      entry.target.style.opacity = '0';
+      entry.target.style.transform = 'translateY(20px)';
+      setTimeout(() => {
+        entry.target.style.transition = 'all 0.5s ease-out';
+        entry.target.style.opacity = '1';
+        entry.target.style.transform = 'translateY(0)';
+      }, i * 60);
+      cardObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.1 });
+
+cards.forEach(card => cardObserver.observe(card));
+</script>
+
+</body>
+</html>

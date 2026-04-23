@@ -1,0 +1,32 @@
+# Virtual environment
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data & output - tracking these for presentations
+# data/
+# output/
+
+# Large files
+*.csv
+*.parquet
+*.pkl
+*.h5
+
+# OS
+.DS_Store
+Thumbs.db
+~$*
+
+# IDE
+.idea/
+
+# Logs
+*.log
