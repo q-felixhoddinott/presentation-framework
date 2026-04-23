@@ -23,6 +23,13 @@ pyproject.toml
 uv.lock
 src/
 
+# Source/reference files (kept locally, not tracked)
+data/analytical-vision.md
+data/Q_Assist_Objective_Review.html
+data/branding-captures/
+output/Q_Assist_Objective_Review.html
+output/slide-5-preview.html
+
 # OS
 .DS_Store
 Thumbs.db
