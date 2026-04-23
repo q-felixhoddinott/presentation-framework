@@ -533,6 +533,33 @@
             grid-column: 1 / -1;
         }
 
+        /* Flow arrows between cards */
+        .cards-grid.flow {
+            position: relative;
+        }
+
+        .cards-grid.flow .card:not(:last-child)::after {
+            content: '→';
+            position: absolute;
+            right: -16px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 24px;
+            color: var(--teal);
+            font-weight: 700;
+            z-index: 10;
+        }
+
+        .cards-grid.flow .card {
+            position: relative;
+        }
+
+        @media (max-width: 900px) {
+            .cards-grid.flow .card:not(:last-child)::after {
+                display: none;
+            }
+        }
+
         .card h3 {
             color: var(--teal);
             font-size: 18px;
@@ -811,7 +838,7 @@
         <p class="description">Accelerate platform configuration and improve quality of output</p>
 
         <p class="context">
-            Analytics as an accelerator for Quantexa 3.0 initiatives (reduced TCO, faster time to value, fewer specialist skills required). Additionally, R&D cycles can be accelerated through models rather than code. Example functionality available or planned:
+            Analytics as an accelerator for Quantexa 3.0 initiatives (reduced TCO, faster time to value, fewer specialist skills required, etc.). Additionally, R&D cycles can be accelerated through models rather than code. Example functionality available or planned:
         </p>
 
         <div class="cards-grid cols-2">
@@ -868,7 +895,7 @@
         <p class="description">Transform raw data into actionable intelligence at scale</p>
 
         <p class="context">
-            These are the production features where analytics increases the value of the platform. It includes all predefined Quantexa analytical IP.
+            Production features using analytics to increase the value of the platform. Development in this space is about maintaining competitive advantages rather than new strategic direction. All features should represent Quantexa USPs; commodity capabilities should be incorporated through open APIs.
         </p>
 
         <div class="cards-grid cols-2">
@@ -900,9 +927,9 @@
             <div class="card">
                 <h3>Contextual Enrichment</h3>
                 <ul>
-                    <li>OOTB scoring</li>
-                    <li>Feature generation</li>
-                    <li>Behavioral pattern detection (anomaly etc)</li>
+                    <li>OOTB scoring and Feature generation</li>
+                    <li>Prebuilt reusable models (SMEs, Shells)</li>
+                    <li>Behavioral pattern detection (graph anomalies etc)</li>
                 </ul>
             </div>
         </div>
@@ -923,12 +950,14 @@
         </div>
 
         <span class="section-tag">Development × Use Context</span>
-        <h2>What Users Do</h2>
-        <p class="description">The analytical lifecycle for building decision logic</p>
+        <h2>Building contextual analytics and decision flows.</h2>
+        <p class="description">We support the analytical lifecycle for building decision logic against contextual data.</p>
 
-        <p class="slide-intro">Serve all users from business users configuring predesigned logic, to Data Scientists with wider range of capabilities.</p>
+        <p class="context">
+            Enable our customers in their development of contextual decisions. Supporting all users from business users configuring predesigned logic, to full range of Data Science methods.
+        </p>
 
-        <div class="cards-grid cols-3">
+        <div class="cards-grid cols-3 flow">
             <div class="card">
                 <h3>Discovery</h3>
                 <ul>
@@ -980,13 +1009,17 @@
         <h2>What We Provide</h2>
         <p class="description">Sandpit capabilities enabling the analytical lifecycle</p>
 
+        <p class="context">
+            Establish development area which allows our customers to prototype, evaluate and validate different decision logic. Focus on serving third party tools with the contextual data which we uniquely provide.
+        </p>
+
         <div class="cards-grid cols-2">
             <div class="card">
                 <h3>Temporal Data Views</h3>
                 <ul>
-                    <li>Historical context over multiple resolver runs</li>
-                    <li>Point-in-time analysis for any date</li>
-                    <li>What-if analysis and backtesting</li>
+                    <li>Historical context over multiple points in time, efficiently calculated.</li>
+                    <li>What-if analysis and backtesting for decisions made at multiple points-in-time</li>
+                    <li>Unlocks Machine Learning based on contextual data</li>
                 </ul>
             </div>
 
@@ -1021,10 +1054,10 @@
             </div>
 
             <div class="card full-width">
-                <h3>All Users</h3>
+                <h3>Enterprise-Quality Decisions</h3>
                 <ul>
-                    <li>Accessible tools provide proven analytics capabilities to wider user base</li>
-                    <li>Interfaces provide Quantexa Context to 3rd party AI</li>
+                    <li>Model monitoring approaches</li>
+                    <li>Capture of development decision points to efficiently generate model documentation</li>
                 </ul>
             </div>
         </div>

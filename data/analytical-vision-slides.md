@@ -55,6 +55,7 @@ Follow these rules exactly when generating HTML from this document:
 ### Card Layout
 - In 2-column layouts: even number of cards renders as grid (e.g., 4 cards = 2×2); odd number makes final card span full width
 - Use `[full-width]` to force any card to span all columns regardless of position
+- Use `[flow]` on a slide to add arrows (→) between cards in a row, indicating sequential process
 
 ### Clickable Links
 - Markdown links `[text](url)` render as styled anchor elements
@@ -120,7 +121,7 @@ Analytics must enable the North Star throughout both the [teal bold: data lifecy
 | Column | Label | Tooltip |
 |--------|-------|---------|
 | Left | Create Context | Transform raw data into Quantexa context. Customer configured out-of-the-box logic to create the entities, graphs, scores and derived characteristics that inform decision-making.  |
-| Right | Use Context | Facilitate customer USPs through custom contextal decisions. |
+| Right | Use Context | Facilitate customer USPs through custom contextual decisions. |
 
 ### Matrix Row Headers
 
@@ -135,7 +136,7 @@ Analytics must enable the North Star throughout both the [teal bold: data lifecy
 | Row | Column | Title | Summary | Links To |
 |-----|--------|-------|---------|----------|
 | Development | Create Context | Configure & Build | Efficient platform configuration maximising quality of context [click-hint: Click to explore →] | dev-create |
-| Development | Use Context | Discover & Develop | Designing decision logic using breadth of approaches: rules, to ML, to AI, to decisions processes [click-hint: Click to explore →] | dev-use |
+| Development | Use Context | Discover & Develop | Designing decision logic using breadth of approaches: rules, to ML, to AI, to decision processes [click-hint: Click to explore →] | dev-use |
 | Production | Create Context | Enrich & Connect | Transforming raw data into actionable intelligence at scale [click-hint: Click to explore →] | prod-create |
 | Production | Use Context | Decide, Act & Measure | Reliable execution of timely decisions at scale [click-hint: Click to explore →] | prod-use |
 
@@ -163,7 +164,7 @@ The mini matrix appears on slides 2-6 as a compact navigation reference. Define 
 
 ### Context
 
-Analytics as an accelerator for Quantexa 3.0 initiatives (reduced TCO, faster time to value, fewer specialist skills required). Additionally, R&D cycles can be accelerated through models rather than code. Example functionality available or planned:
+Analytics as an accelerator for Quantexa 3.0 initiatives (reduced TCO, faster time to value, fewer specialist skills required, etc.). Additionally, R&D cycles can be accelerated through models rather than code. Example functionality available or planned:
 
 ### Card: Automated Development [tip: AI-assisted rather than pure analytics]
 - AI-based ETL generation
@@ -192,7 +193,7 @@ Analytics as an accelerator for Quantexa 3.0 initiatives (reduced TCO, faster ti
 - **Mini Matrix:** prod-create [active]
 
 ### Context
-These are the production features where analytics increases the value of the platform. It includes all predefined Quantexa analytical IP. 
+Production features using analytics to increase the value of the platform. Development in this space is about maintaining competitive advantages rather than new strategic direction. All features should represent Quantexa USPs; commodity capabilities should be incorporated through open APIs. 
 
 
 ### Card: Data Ingestion
@@ -211,9 +212,9 @@ These are the production features where analytics increases the value of the pla
 - Influence networks (pagerank)
 
 ### Card: Contextual Enrichment
-- OOTB scoring
-- Feature generation
-- Behavioral pattern detection (anomaly etc)
+- OOTB scoring and Feature generation
+- Prebuilt reusable models (SMEs, Shells )
+- Behavioral pattern detection (graph anomalies etc)
 
 
  
@@ -223,12 +224,13 @@ These are the production features where analytics increases the value of the pla
 ================================================================================
 
 - **Section Tag:** Development × Use Context
-- **Title:** What Users Do
-- **Description:** The analytical lifecycle for building decision logic
-- **Layout:** 3 columns
+- **Title:** Building contextual analytics and decision flows.  
+- **Description:** We support the analytical lifecycle for building decision logic against contextual data. 
+- **Layout:** 3 columns [flow]
 - **Mini Matrix:** dev-use-workflow [active]
 
-Serve all users from business users configuring predesigned logic, to Data Scientists with wider range of capabilities.
+### Context
+Enable our customers in their development of contextual decisions. Supporting all users from business users configuring predesigned logic, to full range of Data Science methods.
 
 ### Card: Discovery
 - Identify relevant context
@@ -258,10 +260,13 @@ Next: [What We Provide →](#dev-use-capabilities)
 - **Layout:** 2 columns
 - **Mini Matrix:** dev-use-workflow [active]
 
+### Context
+Establish development area which allows our customers to prototype, evaluate and validate different decision logic. Focus on serving third party tools with the contextual data which we uniquely provide.
+
 ### Card: Temporal Data Views
-- Historical context over multiple resolver runs
-- Point-in-time analysis for any date
-- What-if analysis and backtesting
+- Historical context over multiple points in time, efficiently calculated.
+- What-if analysis and backtesting for decisions made at multiple points-in-time
+- Unlocks Machine Learning based on contextual data
 
 ### Card: Security & Access
 - IT-managed 'good enough' security [tip: Pragmatic security provides fewer capabilities than dynamic but overcomes the open door approach]
@@ -276,11 +281,10 @@ Next: [What We Provide →](#dev-use-capabilities)
 ### Card: Analytical Tooling
 - Open interfaces to native Data Science capabilities
 - Proprietary tools where USP exists, e.g. Graph tooling, sampling strategies
-- Model Monitoring, capture of decision strategy decisions
 
-### Card: All Users
-- Accessible tools provide proven analytics capabilities to wider user base
-- Interfaces provide Quantexa Context to 3rd party AI
+### Card: Enterprise-Quality Decisions
+- Model monitoring approaches
+- Capture of development decision points to efficiently generate model documentation  
 
 ================================================================================
 ## SLIDE 6: prod-use
@@ -340,7 +344,7 @@ Reduced barriers for customer-led AI solutions
 ## SLIDE 8: status and next steps
 ================================================================================
 
-- **Section Tag:** Summary
+- **Section Tag:** Roadmap
 - **Title:** Current status and next steps
 - **Description:** Existing and planned functionality
 
