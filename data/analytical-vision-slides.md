@@ -114,6 +114,10 @@ Follow these rules exactly when generating HTML from this document:
 
 Analytics must enable the North Star throughout both the [teal bold: data lifecycle] and the [purple bold: development lifecycle], optimising decision intelligence in terms of both quality and efficiency.
 
+### Context
+
+Analytics should be an accelerator for the Quantexa 3.0 initiatives (reduced TCO, time to value, specialist skill set). Additionally there are analytical approaches which can provide alternative development approaches to manually encoding logic. Example functionality currently being discussed includes the following:
+
 ### Matrix Column Headers
 
 | Column | Label | Tooltip |
