@@ -53,7 +53,7 @@ Follow these rules exactly when generating HTML from this document:
 - To use literal brackets, escape with backslash: `\[not a hint\]`
 
 ### Card Layout
-- In 2-column layouts with an odd number of cards, the final card automatically spans full width
+- In 2-column layouts: even number of cards renders as grid (e.g., 4 cards = 2×2); odd number makes final card span full width
 - Use `[full-width]` to force any card to span all columns regardless of position
 
 ### Clickable Links
@@ -66,7 +66,8 @@ Follow these rules exactly when generating HTML from this document:
 - Only change HTML output when markdown content or formatting spec changes
 
 ### Regeneration
-- HTML is regenerated only when prompted by the user
+- HTML is regenerated only when explicitly prompted by the user (e.g., "regenerate", "render now")
+- Do not regenerate after markdown edits unless explicitly asked
 - This markdown is the single source of truth; always follow it exactly
 - If existing HTML differs from current markdown, the markdown is correct — regenerate from markdown, do not preserve old HTML behavior
 - Do not manually edit the HTML file directly; all changes flow from this markdown
@@ -162,20 +163,27 @@ The mini matrix appears on slides 2-6 as a compact navigation reference. Define 
 
 ### Context
 
-Analytics should be an accelerator for the Quantexa 3.0 initiatives (reduced TCO, time to value, specialist skill set). Additionally there are analytical approaches which can provide alternative development approaches to manually encoding logic. Example functionality currently being discussed includes the following:
+Analytics as an accelerator for the Quantexa 3.0 initiatives (reduced TCO, time to value, specialist skill set). Additionally there are analytical approaches which can provide alternative development approaches to manually encoding logic. Example functionality currently being discussed includes the following:
 
-### Card: Automated Development
-- [teal: ETL generation] → Reduced TCO, faster time to value
-- [teal: Schema inference] → Efficiency and quality
+### Card: Automated Development [tip: AI rather than analtyics]
+- AI based ETL generation 
+- Schema inference improving efficiency and quality
 
 ### Card: Quality Measurement 
-- [teal: Objective measurement of feature quality] → Prioritise effort based on impact
-- [teal: Monitor performance] → Prove ongoing efficacy and identify issues early
+- Objective measurement of feature quality to prioritise effort based on impact
+- Monitor performance to prove ongoing efficacy, identify issues early and ease governance challenges. 
+
+### Card: Models to Replace Code
+- Single/few shot models define deterministic logic based on data examples rather than exhaustive code, e.g. advanced parsers
+
+### Card: Proven analtyical features
+- Propriotary analytical patterns where Quantexa have USP
+- Scoring paterns such as Graph anomaly detection
 
 ### Card: Iterative Development and Tuning
-- [teal: Rapid feedback cycles] → Faster convergence
-- [teal: Temporal data] → More robust and accurate measurement
-- [teal: A/B testing] → Confident configuration choices
+- Rapid feedback cycles enabling faster convergence
+- Temporal data for more robust and accurate measurement
+- A/B testing for confident configuration choices
 
 
 
