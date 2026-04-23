@@ -98,29 +98,27 @@ font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
 
 ### Primary Logotype
 - Full wordmark: "quantexa" in lowercase
-- Purple text with cyan accent on the 'q' tail
-- SVG available at `/images/quantexa.svg` on website
+- Purple text on light backgrounds, white text on dark backgrounds
+- The 'q' has a distinctive teal swoosh as its tail
+- Two color variations: dark (for light backgrounds) and light (for dark backgrounds)
 
 ### Q Lettermark
-- Standalone 'Q' with distinctive cyan checkmark/swoosh
-- Used as favicon, app icon, small spaces
+- Standalone Q mark used as favicon, app icon, small spaces
+- Consists of two elements:
+  1. **Q body**: Brand Purple (#30124B) rounded square/circle shape with opening at bottom-right
+  2. **Teal swoosh**: Teal (#1AE2BF) checkmark/swoosh extending diagonally from bottom-right at ~45°
+- The swoosh forms the distinctive "tail" of the Q
+- Never place Q in a colored box or modify the proportions
 
-### Logo Mark (Presentation)
-```css
-.logo-mark {
-  width: 32px;
-  height: 32px;
-  background: linear-gradient(135deg, var(--teal), var(--accent-purple));
-  border-radius: 8px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-weight: 800;
-  font-size: 16px;
-  color: var(--white);
-}
+### Q Lettermark SVG (Inline)
+```html
+<svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Q body: rounded square with gap -->
+  <path d="M20 4C11.2 4 4 11.2 4 20C4 28.8 11.2 36 20 36C24.4 36 28.4 34.2 31.2 31.2L28 28C26 30 23.2 31.2 20 31.2C13.9 31.2 8.8 26.1 8.8 20C8.8 13.9 13.9 8.8 20 8.8C26.1 8.8 31.2 13.9 31.2 20C31.2 22.4 30.4 24.6 29.2 26.4" stroke="#30124B" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <!-- Teal swoosh/checkmark tail -->
+  <path d="M24 24L36 36" stroke="#1AE2BF" stroke-width="4" stroke-linecap="round"/>
+</svg>
 ```
-Content: "Q"
 
 ---
 

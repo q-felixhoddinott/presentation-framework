@@ -88,7 +88,7 @@ Follow these rules exactly when generating HTML from this document:
 
 ## Metadata
 
-- **Title:** Analytics Impact 
+- **Title:** Analytics Vision
 - **Subtitle:** Analytical Vision
 - **Date:** April 2026
 - **Version:** 1.2

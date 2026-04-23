@@ -18,6 +18,9 @@ __pycache__/
 *.pptx
 *.png
 
+# Exception: allow logo
+!output/q_lettermark.png
+
 # Python (not needed for this project)
 pyproject.toml
 uv.lock
