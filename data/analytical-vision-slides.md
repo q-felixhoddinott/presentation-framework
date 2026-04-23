@@ -70,7 +70,11 @@ Follow these rules exactly when generating HTML from this document:
 - This markdown is the single source of truth; always follow it exactly
 - If existing HTML differs from current markdown, the markdown is correct — regenerate from markdown, do not preserve old HTML behavior
 - Do not manually edit the HTML file directly; all changes flow from this markdown
-- When regenerating, run `git diff` on this file to identify changes since last commit and ensure all are reflected in HTML
+- When regenerating:
+  1. Run `git diff` on this file to identify changes since last commit
+  2. Ensure all changes are reflected in regenerated HTML
+  3. Commit both markdown and HTML changes together
+  4. Push to remote
 
 ---
 
