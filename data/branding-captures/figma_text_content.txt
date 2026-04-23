@@ -1,9 +1,0 @@
-Screenreader support is currently disabled. To enable it, use the Accessibility settings from the Options menu.
-
-Restart
-R
-This website uses cookies, pixel tags, and local storage for performance, personalization, and marketing purposes. We use our own cookies and some from third parties. Only essential cookies are turned on by default. Cookies settings
-Do not allow cookies
-Allow all cookies
-Improve performance by enabling hardware acceleration
-Learn more

@@ -10,15 +10,18 @@ __pycache__/
 # Jupyter
 .ipynb_checkpoints/
 
-# Data & output - tracking these for presentations
-# data/
-# output/
-
 # Large files
 *.csv
 *.parquet
 *.pkl
 *.h5
+*.pptx
+*.png
+
+# Python (not needed for this project)
+pyproject.toml
+uv.lock
+src/
 
 # OS
 .DS_Store
