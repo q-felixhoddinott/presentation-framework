@@ -108,7 +108,7 @@ Follow these rules exactly when generating HTML from this document:
 ### North Star
 
 
-> Quantexa North Star: To empower organizations to drive confident decision-making with trusted, context-driven data and AI. 
+> [teal: Quantexa North Star:] To empower organizations to drive confident decision-making with trusted, context-driven data and AI. 
 
 ### Introduction
 
