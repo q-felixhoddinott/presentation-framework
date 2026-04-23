@@ -170,18 +170,18 @@ The mini matrix appears on slides 2-6 as a compact navigation reference. Define 
 
 ### Context
 
-Analytics as an accelerator for Quantexa 3.0 initiatives (reduced TCO, faster time to value, fewer specialist skills required, etc.). Additionally, R&D cycles can be accelerated through models rather than code. Example functionality available or planned:
+Analytics as an accelerator for Quantexa 3.0 initiatives (reduced TCO, faster time to value, fewer specialist skills required, etc.). Additionally, certain R&D functionality might be more easily developed at high quality through models rather than code. Example functionality available, planned or discussed:
 
 ### Card: Automated Development [tip: AI-assisted rather than pure analytics]
 - AI-based ETL generation
 - Schema inference improving efficiency and quality
 
 ### Card: Quality Measurement
-- Objective measurement of feature quality to prioritise effort based on impact
+- Objective measurement of feature quality to prioritise effort based on impact (e.g. entity Quality)
 - Performance monitoring to prove ongoing efficacy, identify issues early, and ease governance
 
 ### Card: Models to Replace Code
-- Single/few-shot models define deterministic logic from data examples rather than exhaustive code (e.g., advanced parsers)
+- Single/few-shot models define deterministic logic from data examples rather than exhaustive code (e.g. advanced parsers)
 
 ### Card: Iterative Development and Tuning
 - Rapid feedback cycles enabling faster convergence
@@ -267,7 +267,7 @@ Next: [What We Provide →](#dev-use-capabilities)
 - **Mini Matrix:** dev-use-workflow [active]
 
 ### Context
-Introduce a development area which allows our customers to prototype, evaluate and validate different decision logic. Focus on serving third party tools with appropriate interfaces to the contextual data which we uniquely provide.
+Introduce a development area which allows our customers to prototype, evaluate and validate different decision logic. Focus on serving third party tools with appropriate interfaces to the contextual data uniquely provided by Quantexa.
 
 ### Card: Temporal Data Views
 - Historical context over multiple points in time, efficiently calculated.
@@ -292,6 +292,10 @@ Introduce a development area which allows our customers to prototype, evaluate a
 - Model monitoring approaches
 - Capture of development decision points to efficiently generate model documentation  
 
+### Card: Deployment
+- Effective deployment of rapid prototypes to production.
+- Address use cases such as streaming through AI development. 
+
 ================================================================================
 ## SLIDE 6: prod-use
 ================================================================================
@@ -303,11 +307,11 @@ Introduce a development area which allows our customers to prototype, evaluate a
 - **Mini Matrix:** prod-use [active]
 
 ### Context
-Production is where decision logic is operationalized at scale. Analytics ensures timely decision-making, captures decision traces for governance and learning, and monitors ongoing effectiveness to trigger retraining when needed.
+Production is where decision logic is operationalized at scale. This includes efficient operationalisation of complex analytical capabilities. Analytics supports this by capturing decision traces for governance and learning, and monitoring ongoing effectiveness to trigger retraining when needed.
 
 ### Card: Decision Execution
-- Run decision logic at scale (batch and real-time)
-- Scoring against live contextual data
+- Run decision logic against live contextual data at scale in a timely manner
+- Efficient deployment of expensive algorithms in appropriate architectures
 
 ### Card: Decision Tracing
 - Capture decision points, rationale, and contributing factors
