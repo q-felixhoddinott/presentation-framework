@@ -161,17 +161,17 @@ The mini matrix appears on slides 2-6 as a compact navigation reference. Define 
 - **Mini Matrix:** dev-create [active]
 
 ### Card: Automated Development
-- ETL generation → Reduced TCO, faster time to value
-- Schema inference → Efficiency and quality
+- [teal: ETL generation] → Reduced TCO, faster time to value
+- [teal: Schema inference] → Efficiency and quality
 
 ### Card: Quality Measurement 
-- Objective measurement of feature quality → Prioritise effort based on impact
-- Monitor performance → Prove ongoing efficacy and identify issues early. 
+- [teal: Objective measurement of feature quality] → Prioritise effort based on impact
+- [teal: Monitor performance] → Prove ongoing efficacy and identify issues early
 
-### Card: Iterative development and Tuning
-- Rapid feedback cycles → Faster convergence
-- Temporal data → More robust and accurate measurement
-- A/B testing → Confident configuration choices
+### Card: Iterative Development and Tuning
+- [teal: Rapid feedback cycles] → Faster convergence
+- [teal: Temporal data] → More robust and accurate measurement
+- [teal: A/B testing] → Confident configuration choices
 
 
 
