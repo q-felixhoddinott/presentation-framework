@@ -18,6 +18,7 @@ See `shared/rendering-instructions.md` for rendering rules.
 | Slide ID | Nav Label |
 |----------|-----------|
 | intro | Introduction |
+| effective-presentations | Effective Presentations |
 
 ================================================================================
 ## SLIDE 1: intro
@@ -40,6 +41,34 @@ This is a trial presentation mainly to see if this approach works. There are a f
 ### Card: Great Presentations
 - The output needs to look great by default
 - It should be very easy to give feedback or make manual updates 
+
+================================================================================
+## SLIDE 2: effective-presentations
+================================================================================
+
+- **Section Tag:** Best Practices
+- **Title:** Keys to Effective Presentations
+- **Description:** Principles that make presentations memorable and impactful
+- **Layout:** 3 columns
+
+### Context
+
+Great presentations balance clarity, engagement, and purpose. These principles apply whether presenting to executives, clients, or technical teams.
+
+### Card: Clear Structure
+- Lead with your key message upfront
+- Use the rule of three for memorable points
+- End with a clear call to action
+
+### Card: Visual Impact
+- One idea per slide keeps focus sharp
+- Use whitespace generously
+- Charts and visuals beat bullet points
+
+### Card: Audience Connection
+- Know your audience's priorities
+- Tell stories to make data memorable
+- Anticipate questions and objections
 
 ================================================================================
 ================================================================================
