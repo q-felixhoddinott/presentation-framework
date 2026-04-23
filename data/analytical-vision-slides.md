@@ -99,7 +99,7 @@ Follow these rules exactly when generating HTML from this document:
 
 | Slide ID | Nav Label |
 |----------|-----------|
-| matrix | Matrix |
+| matrix | Overview |
 | dev-create | Dev: Create |
 | prod-create | Prod: Create |
 | dev-use-workflow | DS Workflow |
