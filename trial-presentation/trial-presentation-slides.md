@@ -19,6 +19,7 @@ See `shared/rendering-instructions.md` for rendering rules.
 |----------|-----------|
 | intro | Introduction |
 | effective-presentations | Effective Presentations |
+| quantexa-visuals | Quantexa Visuals |
 
 ================================================================================
 ## SLIDE 1: intro
@@ -69,6 +70,31 @@ Great presentations balance clarity, engagement, and purpose. These principles a
 - Know your audience's priorities
 - Tell stories to make data memorable
 - Anticipate questions and objections
+
+================================================================================
+## SLIDE 3: quantexa-visuals
+================================================================================
+
+- **Section Tag:** Platform
+- **Title:** Quantexa Visual Identity
+- **Description:** Sample imagery from the Quantexa Decision Intelligence Platform
+- **Layout:** 2 columns
+
+### Context
+
+These images showcase Quantexa's platform capabilities and brand aesthetic, featuring data visualization, collaborative decision-making, and the unified platform architecture.
+
+### Card: Platform Architecture
+![Quantexa Markitecture](https://a-us.storyblok.com/f/1012896/1928x729/1dbff45fb9/markitecture.svg)
+
+### Card: Data Visualization
+![Person viewing flowchart](https://a-us.storyblok.com/f/1012896/1920x1080/76072c94b2/man-computer-visualisation.jpg)
+
+### Card: Collaborative Decisions
+![Decision augmentation](https://a-us.storyblok.com/f/1012896/1920x1080/4e8cbf4b94/decision-augmentation.jpeg)
+
+### Card: AI-Ready Data
+![Q on data](https://a-us.storyblok.com/f/1012896/480x788/eb6c044102/q-on-data.jpg)
 
 ================================================================================
 ================================================================================
