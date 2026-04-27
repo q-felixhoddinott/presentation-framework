@@ -1,30 +1,29 @@
 # Presentations
 
-Presentation automation with Playwright for browser control.
+Markdown-to-HTML presentation generator with Claude Code skills.
 
 ## Structure
-- `src/` - Python scripts and modules
-- `notebooks/` - Jupyter notebooks
-- `data/` - Raw data files
-- `output/` - Generated results (screenshots, recordings)
+- `shared/` - Shared resources (brand, rendering rules, assets)
+- `<presentation>/` - One folder per presentation
+  - `<name>.md` - Content and formatting spec
+  - `<name>.html` - Generated HTML (tracked)
+  - `reference/` - Source materials (gitignored)
+
+## Skills
+
+### /new-presentation <name>
+Create a new presentation folder with template structure.
+
+### /render [name]
+Regenerate HTML from markdown source. Embeds logo as base64, applies proofreading, commits changes.
 
 ## Key Files
-- `src/main.py` - Entry point
-- `notebooks/analysis.ipynb` - Main analysis
-- `data/analytical-vision.md` - High-level vision: North Star and Two Pillars
-- `data/sandpit-vision.md` - Detailed Sandpit/analytical layer vision
-- `data/quantexa-brand-reference.md` - Brand guidelines (colors, typography, components)
+- `shared/rendering-instructions.md` - Generic rendering rules for all presentations
+- `shared/brand-reference.md` - Quantexa brand colors, typography, components
+- `shared/assets/q_lettermark.png` - Logo for embedding
 
 ## Presentation Workflow
-1. Edit content in `data/analytical-vision.md` (markdown source)
-2. Generate HTML using brand reference for styling
-3. Output to `output/` directory
-
-## Playwright
-After setup, install browsers with:
-```bash
-uv run playwright install chromium
-```
-
-## Notes
-Project-specific considerations.
+1. `/new-presentation <name>` - Create structure
+2. Add reference materials to `<name>/reference/`
+3. Edit `<name>/<name>-slides.md`
+4. `/render <name>` - Generate HTML, commit, push
