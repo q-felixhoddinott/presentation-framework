@@ -7,8 +7,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
-      --black: #000000;
-      --deep-purple: #210C33;
+      --deep-purple: #1F0B32;
       --brand-purple: #30124B;
       --mid-purple: #571E8D;
       --accent-purple: #9A58DA;
@@ -35,14 +34,14 @@
 
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      background: var(--black);
+      background: var(--deep-purple);
       color: var(--white);
       min-height: 100vh;
     }
 
     section {
       min-height: 100vh;
-      padding: 60px 60px 60px;
+      padding: 100px 60px 60px;
       scroll-snap-align: start;
       position: relative;
       z-index: 1;
@@ -121,18 +120,16 @@
     .objective-card .description {
       font-size: 14px;
       color: rgba(255, 255, 255, 0.8);
-      line-height: 1.6;
       margin-bottom: 20px;
-      padding-bottom: 20px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      line-height: 1.6;
     }
 
     .objective-card .approach-label {
-      font-size: 11px;
-      font-weight: 700;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent-purple);
       text-transform: uppercase;
       letter-spacing: 1px;
-      color: var(--accent-purple);
       margin-bottom: 12px;
     }
 
@@ -141,36 +138,34 @@
     }
 
     .objective-card li {
-      font-size: 14px;
-      color: rgba(255, 255, 255, 0.8);
-      line-height: 1.5;
       display: flex;
       align-items: flex-start;
       gap: 12px;
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.8);
       margin-bottom: 12px;
-    }
-
-    .objective-card li:last-child {
-      margin-bottom: 0;
+      line-height: 1.5;
     }
 
     .objective-card li::before {
       content: '';
       width: 8px;
       height: 8px;
-      border-radius: 50%;
       background: var(--teal);
-      flex-shrink: 0;
+      border-radius: 50%;
       margin-top: 6px;
+      flex-shrink: 0;
     }
 
-    .cards-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 24px;
+    .cards-container {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
       max-width: 900px;
       margin: 0 auto;
       width: 100%;
+      gap: 24px;
     }
 
     .card {
@@ -193,83 +188,103 @@
       margin-bottom: 16px;
     }
 
-    .card > p {
+    .card .card-description {
       font-size: 14px;
       color: rgba(255, 255, 255, 0.8);
       line-height: 1.6;
       margin-bottom: 16px;
     }
 
-    .card > p:last-child {
-      margin-bottom: 0;
-    }
-
     .card ul {
       list-style: none;
+      margin-bottom: 16px;
     }
 
     .card li {
-      font-size: 14px;
-      color: rgba(255, 255, 255, 0.8);
-      line-height: 1.5;
       display: flex;
       align-items: flex-start;
       gap: 12px;
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.8);
       margin-bottom: 12px;
-    }
-
-    .card li:last-child {
-      margin-bottom: 0;
+      line-height: 1.5;
     }
 
     .card li::before {
       content: '';
       width: 8px;
       height: 8px;
-      border-radius: 50%;
       background: var(--teal);
-      flex-shrink: 0;
+      border-radius: 50%;
       margin-top: 6px;
+      flex-shrink: 0;
     }
 
-    .card .considerations {
-      margin-top: 20px;
-      padding: 20px 24px;
+    .considerations {
       background: rgba(154, 88, 218, 0.1);
-      border: 1px solid rgba(154, 88, 218, 0.25);
       border-left: 3px solid var(--accent-purple);
-      border-radius: 8px;
+      padding: 16px 20px;
+      border-radius: 0 8px 8px 0;
+      margin-top: 8px;
     }
 
-    .card .considerations .box-title {
-      display: block;
-      font-size: 13px;
-      font-weight: 700;
+    .considerations-title {
+      font-size: 12px;
+      font-weight: 600;
       color: var(--accent-purple);
       text-transform: uppercase;
       letter-spacing: 1px;
       margin-bottom: 12px;
     }
 
-    .card .considerations ul {
-      margin: 0;
-    }
-
-    .card .considerations li {
-      font-size: 13px;
-      color: rgba(255, 255, 255, 0.75);
-      margin-bottom: 10px;
-    }
-
-    .card .considerations li:last-child {
+    .considerations ul {
       margin-bottom: 0;
     }
 
-    .card .considerations li::before {
-      width: 6px;
-      height: 6px;
-      background: var(--accent-purple);
-      margin-top: 6px;
+    .considerations li {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.7);
+      margin-bottom: 8px;
+    }
+
+    .considerations li:last-child {
+      margin-bottom: 0;
+    }
+
+    .home-button {
+      position: fixed;
+      bottom: 32px;
+      right: 32px;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--teal), var(--accent-purple));
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 20px rgba(26, 226, 191, 0.3);
+      transition: all 0.3s ease;
+      opacity: 0;
+      pointer-events: none;
+      z-index: 100;
+    }
+
+    .home-button.visible {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .home-button:hover {
+      transform: scale(1.1);
+      box-shadow: 0 6px 30px rgba(26, 226, 191, 0.4);
+    }
+
+    .home-button svg {
+      width: 24px;
+      height: 24px;
+      fill: var(--white);
     }
 
     @media (max-width: 900px) {
@@ -280,7 +295,7 @@
 
     @media (max-width: 768px) {
       section {
-        padding: 40px 24px 40px;
+        padding: 80px 24px 40px;
       }
     }
   </style>
@@ -296,7 +311,7 @@
       <div class="objectives-table">
         <div class="objective-card">
           <h3>Unified Innovation Strategy</h3>
-          <div class="description">Align innovation planning across Product & R&D under the new Head of Innovation. Move from ad-hoc experiments to a structured programme driving innovation to GA Products</div>
+          <p class="description">Align innovation planning across Product & R&D under the new Head of Innovation. Move from ad-hoc experiments to a structured programme driving innovation to GA Products</p>
           <div class="approach-label">Approach</div>
           <ul>
             <li>Better alignment between innovation and roadmap within Product teams</li>
@@ -306,7 +321,7 @@
         </div>
         <div class="objective-card">
           <h3>Innovation-to-Customer Pipeline</h3>
-          <div class="description">Establish a clear path from private preview to mature, tested, GA products. Remove blockers that prevent validation and enable co-development of new capabilities with suitable customers.</div>
+          <p class="description">Establish a clear path from private preview to mature, tested, GA products. Remove blockers that prevent validation and enable co-development of new capabilities with suitable customers.</p>
           <div class="approach-label">Approach</div>
           <ul>
             <li>Create pipeline of manageable numbers of suitable customers for components in private and public preview</li>
@@ -315,7 +330,7 @@
         </div>
         <div class="objective-card">
           <h3>Deliver Innovation Experiments</h3>
-          <div class="description">Deliver at least 5 innovations that result in value</div>
+          <p class="description">Deliver at least 5 innovations that result in value</p>
           <div class="approach-label">Approach</div>
           <ul>
             <li>Not all experiments will make it to product but we must always aim for value such as new product components, patent applications, or marketable papers (white papers or academic).</li>
@@ -332,16 +347,16 @@
       <h2>A Culture of Innovation in R&D</h2>
       <p>Embedding innovation practices throughout all R&D teams</p>
     </div>
-    <div class="cards-grid">
+    <div class="cards-container">
       <div class="card">
         <h3>AI-First Product Design</h3>
-        <p>Make AI a default consideration in all new component design (i.e. AI embedded in our product, not only used in the build of it).</p>
+        <p class="card-description">Make AI a default consideration in all new component design (i.e. AI embedded in our product, not only used in the build of it).</p>
         <ul>
           <li>Consider a full range of AI methods from generative AI to ML to graph intelligence</li>
           <li>Deliverables include AI Accelerators and Expert AI Co-Pilots</li>
         </ul>
         <div class="considerations">
-          <span class="box-title">Considerations</span>
+          <div class="considerations-title">Considerations</div>
           <ul>
             <li>Investors and customers increasingly accept responsible AI adoption is essential to remain competitive.</li>
             <li>Some organisations will lag, and we may have to continue to offer higher TCO options (e.g. manual editing of config if Agent is rejected, or maintaining an older component)</li>
@@ -352,9 +367,31 @@
       </div>
       <div class="card">
         <h3>Broaden Innovation Days</h3>
-        <p>Scale innovation days consistently across all R&D teams, targeting 75% participation. Build on successes in Parsers and DevEx teams; track conversion to roadmap items.</p>
+        <p class="card-description">Scale innovation days consistently across all R&D teams, targeting 75% participation. Build on successes in Parsers and DevEx teams; track conversion to roadmap items.</p>
       </div>
     </div>
   </section>
+
+  <a href="#new-innovation" class="home-button" id="homeButton">
+    <svg viewBox="0 0 24 24">
+      <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+    </svg>
+  </a>
+
+  <script>
+    const sections = document.querySelectorAll('section');
+    const homeButton = document.getElementById('homeButton');
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const isFirst = entry.target.id === 'new-innovation';
+          homeButton.classList.toggle('visible', !isFirst);
+        }
+      });
+    }, { threshold: 0.5 });
+
+    sections.forEach(section => observer.observe(section));
+  </script>
 </body>
 </html>

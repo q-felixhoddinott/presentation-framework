@@ -73,7 +73,7 @@ Do not modify this section unless changing the visual design.
 
 | Name | Hex | Usage |
 |------|-----|-------|
-| Black | #000000 | Page background |
+| Black | #000000 | — |
 | Deep Purple | #210C33 | Nav backgrounds, tooltips |
 | Brand Purple | #30124B | Headers, nav backgrounds |
 | Mid Purple | #571E8D | Gradients, secondary elements |
@@ -105,7 +105,7 @@ Do not modify this section unless changing the visual design.
 
 ### Layout
 
-- **Page Background:** Plain black (#000000)
+- **Page Background:** Deep Purple (#1F0B32)
 - **Ambient Overlay:** None
 - **Navigation Bar:** Fixed top, height 64px, background Deep Purple at 95% opacity with 20px blur backdrop
 - **Slide Padding:** 100px top, 60px sides, 60px bottom
