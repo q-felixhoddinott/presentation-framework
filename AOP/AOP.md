@@ -116,8 +116,8 @@ Do not modify this section unless changing the visual design.
 ### Detail Slides
 
 - **Section Tag:** Teal text, Teal background at 15% opacity, 6px 14px padding, 4px border radius
-- **Header Alignment:** Center
-- **Description:** 16px, white at 70% opacity, max-width 600px, centered
+- **Header Alignment:** Left
+- **Description:** 16px, white at 70% opacity, max-width 600px, left-aligned
 
 ---
 
