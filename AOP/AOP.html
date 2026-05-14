@@ -53,68 +53,9 @@
       z-index: 0;
     }
 
-    nav {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 64px;
-      background: rgba(33, 12, 51, 0.95);
-      backdrop-filter: blur(20px);
-      display: flex;
-      align-items: center;
-      padding: 0 32px;
-      z-index: 100;
-      border-bottom: 1px solid rgba(154, 88, 218, 0.2);
-    }
-
-    .logo-mark {
-      width: 36px;
-      height: 36px;
-      border-radius: 8px;
-      overflow: hidden;
-      margin-right: 16px;
-      flex-shrink: 0;
-    }
-
-    .logo-mark img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .nav-title {
-      font-size: 16px;
-      font-weight: 600;
-      color: var(--white);
-      margin-right: 32px;
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 8px;
-      margin-left: auto;
-    }
-
-    .nav-links a {
-      font-size: 12px;
-      font-weight: 500;
-      color: rgba(255, 255, 255, 0.7);
-      text-decoration: none;
-      padding: 8px 12px;
-      border-radius: 6px;
-      transition: all 0.2s ease;
-    }
-
-    .nav-links a:hover,
-    .nav-links a.active {
-      color: var(--white);
-      background: rgba(87, 30, 141, 0.2);
-    }
-
     section {
       min-height: 100vh;
-      padding: 100px 60px 60px;
+      padding: 60px 60px 60px;
       scroll-snap-align: start;
       position: relative;
       z-index: 1;
@@ -271,70 +212,6 @@
       line-height: 1.6;
     }
 
-    .slide-dots {
-      position: fixed;
-      right: 24px;
-      top: 50%;
-      transform: translateY(-50%);
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      z-index: 100;
-    }
-
-    .slide-dots a {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      background: rgba(255, 255, 255, 0.3);
-      transition: all 0.2s ease;
-    }
-
-    .slide-dots a:hover {
-      background: rgba(255, 255, 255, 0.6);
-    }
-
-    .slide-dots a.active {
-      background: var(--teal);
-      transform: scale(1.3);
-    }
-
-    .home-button {
-      position: fixed;
-      bottom: 32px;
-      right: 32px;
-      width: 56px;
-      height: 56px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, var(--teal), var(--accent-purple));
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 4px 20px rgba(26, 226, 191, 0.3);
-      cursor: pointer;
-      transition: all 0.2s ease;
-      z-index: 100;
-      text-decoration: none;
-      opacity: 0;
-      pointer-events: none;
-    }
-
-    .home-button.visible {
-      opacity: 1;
-      pointer-events: auto;
-    }
-
-    .home-button:hover {
-      transform: scale(1.1);
-      box-shadow: 0 6px 24px rgba(26, 226, 191, 0.4);
-    }
-
-    .home-button svg {
-      width: 24px;
-      height: 24px;
-      fill: var(--white);
-    }
-
     @media (max-width: 900px) {
       .objectives-table {
         grid-template-columns: 1fr;
@@ -343,40 +220,12 @@
 
     @media (max-width: 768px) {
       section {
-        padding: 80px 24px 40px;
-      }
-
-      .nav-links {
-        display: none;
-      }
-
-      .slide-dots {
-        display: none;
+        padding: 40px 24px 40px;
       }
     }
   </style>
 </head>
 <body>
-  <nav>
-    <a href="#new-innovation" class="logo-mark">
-      <img src="data:image/png;base64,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" alt="Q">
-    </a>
-    <span class="nav-title">AOP</span>
-    <div class="nav-links">
-      <a href="#new-innovation">New Innovation</a>
-      <a href="#innovation-rd">Culture of Innovation</a>
-    </div>
-  </nav>
-
-  <div class="slide-dots">
-    <a href="#new-innovation" title="New Innovation"></a>
-    <a href="#innovation-rd" title="A Culture of Innovation in R&D"></a>
-  </div>
-
-  <a href="#new-innovation" class="home-button">
-    <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
-  </a>
-
   <section id="new-innovation">
     <div class="slide-header">
       <span class="section-tag">R&D Innovation</span>
@@ -434,33 +283,5 @@
       </div>
     </div>
   </section>
-
-  <script>
-    const sections = document.querySelectorAll('section');
-    const navLinks = document.querySelectorAll('.nav-links a');
-    const dots = document.querySelectorAll('.slide-dots a');
-    const homeButton = document.querySelector('.home-button');
-
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          const id = entry.target.id;
-
-          navLinks.forEach(link => {
-            link.classList.toggle('active', link.getAttribute('href') === '#' + id);
-          });
-
-          dots.forEach(dot => {
-            dot.classList.toggle('active', dot.getAttribute('href') === '#' + id);
-          });
-
-          const isFirst = entry.target === sections[0];
-          homeButton.classList.toggle('visible', !isFirst);
-        }
-      });
-    }, { threshold: 0.5 });
-
-    sections.forEach(section => observer.observe(section));
-  </script>
 </body>
 </html>
