@@ -124,12 +124,12 @@ Do not modify this section unless changing the visual design.
 
 ### Cards
 
-- **Background:** White at 6% opacity
+- **Background:** Accent Purple at 15% opacity
 - **Border:** White at 10% opacity, 1px solid
 - **Border Radius:** 16px
 - **Padding:** 32px
 - **Hover Border:** Teal
-- **Hover Background:** White at 10% opacity
+- **Hover Background:** Accent Purple at 22% opacity
 - **Card Title:** Teal, 18px, weight 700, margin-bottom 16px
 
 ---
