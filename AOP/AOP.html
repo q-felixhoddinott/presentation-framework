@@ -206,14 +206,14 @@
       margin-bottom: 16px;
     }
 
-    .card p {
+    .card > p {
       font-size: 14px;
       color: rgba(255, 255, 255, 0.8);
       line-height: 1.6;
       margin-bottom: 16px;
     }
 
-    .card p:last-child {
+    .card > p:last-child {
       margin-bottom: 0;
     }
 
@@ -245,6 +245,47 @@
       margin-top: 6px;
     }
 
+    /* Blockquote / Text Box styling */
+    .card .considerations {
+      margin-top: 20px;
+      padding: 20px 24px;
+      background: rgba(154, 88, 218, 0.1);
+      border: 1px solid rgba(154, 88, 218, 0.25);
+      border-left: 3px solid var(--accent-purple);
+      border-radius: 8px;
+    }
+
+    .card .considerations .box-title {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--accent-purple);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 12px;
+    }
+
+    .card .considerations ul {
+      margin: 0;
+    }
+
+    .card .considerations li {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.75);
+      margin-bottom: 10px;
+    }
+
+    .card .considerations li:last-child {
+      margin-bottom: 0;
+    }
+
+    .card .considerations li::before {
+      width: 6px;
+      height: 6px;
+      background: var(--accent-purple);
+      margin-top: 6px;
+    }
+
     @media (max-width: 900px) {
       .objectives-table {
         grid-template-columns: 1fr;
@@ -269,11 +310,11 @@
       <div class="objectives-table">
         <div class="objective-card">
           <h3>Unified Innovation Strategy</h3>
-          <div class="description">Align innovation planning across Product & R&D under the new Head of Innovation. Move from ad-hoc experiments to a structured programme driving innovation to GA product</div>
+          <div class="description">Align innovation planning across Product & R&D under the new Head of Innovation. Move from ad-hoc experiments to a structured programme driving innovation to GA Products</div>
           <div class="approach-label">Approach</div>
           <ul>
-            <li>Better alignment between innovation and roadmap in product</li>
-            <li>Product coverage across all innovation initiatives</li>
+            <li>Better alignment between innovation and roadmap within Product teams</li>
+            <li>Product team coverage across all innovation initiatives</li>
             <li>Extension of Q-Labs</li>
           </ul>
         </div>
@@ -282,16 +323,16 @@
           <div class="description">Establish a clear path from private preview to mature, tested, GA products. Remove blockers that prevent validation and enable co-development of new capabilities with suitable clients.</div>
           <div class="approach-label">Approach</div>
           <ul>
-            <li>Create pipeline of manageable numbers of suitable customers for components in private preview</li>
+            <li>Create pipeline of manageable numbers of suitable customers for components in private and public preview</li>
             <li>Suitable interaction with GTM teams on all preview stages</li>
           </ul>
         </div>
         <div class="objective-card">
           <h3>Deliver Innovation Experiments</h3>
-          <div class="description">Deliver at least 5 innovations that result in value such as new product components, patent applications, or marketable papers (white papers or academic).</div>
+          <div class="description">Deliver at least 5 innovations that result in value</div>
           <div class="approach-label">Approach</div>
           <ul>
-            <li>Not all experiments will make it to product but we must always aim for value</li>
+            <li>Not all experiments will make it to product but we must always aim for value such as new product components, patent applications, or marketable papers (white papers or academic).</li>
             <li>Example initiatives: Context Graphs, Scoring Lab, NextGen ER, Applied AI Accelerators & Expert AI Co-Pilots</li>
           </ul>
         </div>
@@ -308,11 +349,20 @@
     <div class="cards-grid">
       <div class="card">
         <h3>AI-First Product Design</h3>
-        <p>Make AI a default consideration in all new component design.</p>
+        <p>Make AI a default consideration in all new component design (i.e. embedded in our product, not only used in the build of it).</p>
         <ul>
-          <li>e.g. generative AI, ML, graph intelligence</li>
+          <li>Consider a full range of AI methods from generative AI to ML to graph intelligence</li>
           <li>Deliverables include AI Accelerators and Expert AI Co-Pilots</li>
         </ul>
+        <div class="considerations">
+          <span class="box-title">Considerations</span>
+          <ul>
+            <li>Investors and clients increasingly expect responsible AI adoption as essential to remain competitive.</li>
+            <li>Some organisations will lag. We may need higher TCO options (e.g. manual config if Agent is rejected, or maintaining an older component)</li>
+            <li>Proving and documenting AI component efficacy will be essential</li>
+            <li>AI-first does not mean using AI where there is no advantage</li>
+          </ul>
+        </div>
       </div>
       <div class="card">
         <h3>Broaden Innovation Days</h3>

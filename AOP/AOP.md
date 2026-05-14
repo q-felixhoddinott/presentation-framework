@@ -28,9 +28,9 @@ See `shared/rendering-instructions.md` for rendering rules.
 
 | Objective | Description | Approach |
 |-----------|-------------|----------|
-| Unified Innovation Strategy | Align innovation planning across Product & R&D under the new Head of Innovation. Move from ad-hoc experiments to a structured programme driving innovation to GA Products |• Better alignment between innovation and roadmap within Product teams<br>• Product coverage across all innovation initiatives <br>• Extension of Q-Labs |
-| Innovation-to-Customer Pipeline | Establish a clear path from private preview to mature, tested, GA products. Remove blockers that prevent validation and enable co-development of new capabilities with suitable clients. |•  Create pipeline of manageable numbers of suitable customers for components in private preview<br>• Suitable interaction with GTM teams on all preview stages  |
-| Deliver Innovation Experiments | Deliver at least 5 innovations that result in value such as new product components, patent applications, or marketable papers (white papers or academic). |  • Not all experiments will make it to product but we must always aim for value <br> • Example initiatives: Context Graphs, Scoring Lab, NextGen ER, Applied AI Accelerators & Expert AI Co-Pilots|
+| Unified Innovation Strategy | Align innovation planning across Product & R&D under the new Head of Innovation. Move from ad-hoc experiments to a structured programme driving innovation to GA Products |• Better alignment between innovation and roadmap within Product teams<br>• Product team coverage across all innovation initiatives <br>• Extension of Q-Labs |
+| Innovation-to-Customer Pipeline | Establish a clear path from private preview to mature, tested, GA products. Remove blockers that prevent validation and enable co-development of new capabilities with suitable clients. |•  Create pipeline of manageable numbers of suitable customers for components in private and public preview<br>• Suitable interaction with GTM teams on all preview stages  |
+| Deliver Innovation Experiments | Deliver at least 5 innovations that result in value|  • Not all experiments will make it to product but we must always aim for value such as new product components, patent applications, or marketable papers (white papers or academic). <br> • Example initiatives: Context Graphs, Scoring Lab, NextGen ER, Applied AI Accelerators & Expert AI Co-Pilots|
 
 
 
@@ -44,10 +44,16 @@ See `shared/rendering-instructions.md` for rendering rules.
 - **Layout:** 1 column
 
 ### Card: AI-First Product Design
-Make AI a default consideration in all new component design.
+Make AI a default consideration in all new component design (i.e. embedded in our product, not only used in the build of it).
 
-- e.g. generative AI, ML, graph intelligence
+- Consider a full range of AI methods from generative AI to ML to graph intelligence
 - Deliverables include AI Accelerators and Expert AI Co-Pilots
+
+> **Considerations**
+> - Investors and clients increasingly expect responsible AI adoption as essential to remain competitive. 
+> - Some organisations will lag. We may need higher TCO options (e.g. manual config if Agent is rejected, or maintaining an older component)
+> - Proving and documenting AI component efficacy will be essential
+> - AI-first does not mean using AI where there is no advantage
 
 ### Card: Broaden Innovation Days
 Scale innovation days consistently across all R&D teams, targeting 75% participation. Build on successes in Parsers and DevEx teams; track conversion to roadmap items.
