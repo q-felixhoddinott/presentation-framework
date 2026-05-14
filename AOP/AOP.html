@@ -210,6 +210,39 @@
       font-size: 14px;
       color: rgba(255, 255, 255, 0.8);
       line-height: 1.6;
+      margin-bottom: 16px;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .card ul {
+      list-style: none;
+    }
+
+    .card li {
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.8);
+      line-height: 1.5;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .card li:last-child {
+      margin-bottom: 0;
+    }
+
+    .card li::before {
+      content: '';
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--teal);
+      flex-shrink: 0;
+      margin-top: 6px;
     }
 
     @media (max-width: 900px) {
@@ -275,7 +308,11 @@
     <div class="cards-grid">
       <div class="card">
         <h3>AI-First Product Design</h3>
-        <p>Embed AI capabilities—generative methods, ML, graph intelligence—as a default consideration in all new component design. Deliver AI Accelerators and Expert AI Co-Pilots to maintain and extend market leadership.</p>
+        <p>Make AI a default consideration in all new component design.</p>
+        <ul>
+          <li>e.g. generative AI, ML, graph intelligence</li>
+          <li>Deliverables include AI Accelerators and Expert AI Co-Pilots</li>
+        </ul>
       </div>
       <div class="card">
         <h3>Broaden Innovation Days</h3>

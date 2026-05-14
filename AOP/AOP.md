@@ -5,6 +5,7 @@ See `shared/rendering-instructions.md` for rendering rules.
 
 ## Rendering Overrides
 - **Logo:** Skip logo embedding for this presentation (no logo in nav bar)
+- **Tooltips:** Do not use inline tooltips for this presentation
 
 ---
 
@@ -27,7 +28,7 @@ See `shared/rendering-instructions.md` for rendering rules.
 
 | Objective | Description | Approach |
 |-----------|-------------|----------|
-| Unified Innovation Strategy | Align innovation planning across Product & R&D under the new Head of Innovation. Move from ad-hoc experiments to a structured programme driving innovation to GA product |• Better alignment between innovation and roadmap in product<br>• Product coverage across all innovation initiatives <br>• Extension of Q-Labs |
+| Unified Innovation Strategy | Align innovation planning across Product & R&D under the new Head of Innovation. Move from ad-hoc experiments to a structured programme driving innovation to GA Products |• Better alignment between innovation and roadmap within Product teams<br>• Product coverage across all innovation initiatives <br>• Extension of Q-Labs |
 | Innovation-to-Customer Pipeline | Establish a clear path from private preview to mature, tested, GA products. Remove blockers that prevent validation and enable co-development of new capabilities with suitable clients. |•  Create pipeline of manageable numbers of suitable customers for components in private preview<br>• Suitable interaction with GTM teams on all preview stages  |
 | Deliver Innovation Experiments | Deliver at least 5 innovations that result in value such as new product components, patent applications, or marketable papers (white papers or academic). |  • Not all experiments will make it to product but we must always aim for value <br> • Example initiatives: Context Graphs, Scoring Lab, NextGen ER, Applied AI Accelerators & Expert AI Co-Pilots|
 
@@ -43,7 +44,10 @@ See `shared/rendering-instructions.md` for rendering rules.
 - **Layout:** 1 column
 
 ### Card: AI-First Product Design
-Embed AI capabilities—generative methods, ML, graph intelligence—as a default consideration in all new component design. Deliver AI Accelerators and Expert AI Co-Pilots to maintain and extend market leadership.
+Make AI a default consideration in all new component design.
+
+- e.g. generative AI, ML, graph intelligence
+- Deliverables include AI Accelerators and Expert AI Co-Pilots
 
 ### Card: Broaden Innovation Days
 Scale innovation days consistently across all R&D teams, targeting 75% participation. Build on successes in Parsers and DevEx teams; track conversion to roadmap items.
