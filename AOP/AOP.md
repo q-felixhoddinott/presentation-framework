@@ -29,7 +29,7 @@ See `shared/rendering-instructions.md` for rendering rules.
 | Objective | Description | Approach |
 |-----------|-------------|----------|
 | Unified Innovation Strategy | Align innovation planning across Product & R&D under the new Head of Innovation. Move from ad-hoc experiments to a structured programme driving innovation to GA Products |• Better alignment between innovation and roadmap within Product teams<br>• Product team coverage across all innovation initiatives <br>• Extension of Q-Labs |
-| Innovation-to-Customer Pipeline | Establish a clear path from private preview to mature, tested, GA products. Remove blockers that prevent validation and enable co-development of new capabilities with suitable clients. |•  Create pipeline of manageable numbers of suitable customers for components in private and public preview<br>• Suitable interaction with GTM teams on all preview stages  |
+| Innovation-to-Customer Pipeline | Establish a clear path from private preview to mature, tested, GA products. Remove blockers that prevent validation and enable co-development of new capabilities with suitable customers. |•  Create pipeline of manageable numbers of suitable customers for components in private and public preview<br>• Suitable interaction with GTM teams for preview products |
 | Deliver Innovation Experiments | Deliver at least 5 innovations that result in value|  • Not all experiments will make it to product but we must always aim for value such as new product components, patent applications, or marketable papers (white papers or academic). <br> • Example initiatives: Context Graphs, Scoring Lab, NextGen ER, Applied AI Accelerators & Expert AI Co-Pilots|
 
 
@@ -44,15 +44,15 @@ See `shared/rendering-instructions.md` for rendering rules.
 - **Layout:** 1 column
 
 ### Card: AI-First Product Design
-Make AI a default consideration in all new component design (i.e. embedded in our product, not only used in the build of it).
+Make AI a default consideration in all new component design (i.e. AI embedded in our product, not only used in the build of it).
 
 - Consider a full range of AI methods from generative AI to ML to graph intelligence
 - Deliverables include AI Accelerators and Expert AI Co-Pilots
 
 > **Considerations**
-> - Investors and clients increasingly expect responsible AI adoption as essential to remain competitive. 
-> - Some organisations will lag. We may need higher TCO options (e.g. manual config if Agent is rejected, or maintaining an older component)
-> - Proving and documenting AI component efficacy will be essential
+> - Investors and customers increasingly accept responsible AI adoption is essential to remain competitive. 
+> - Some organisations will lag, and we may have to continue to offer higher TCO options (e.g. manual editing of config if Agent is rejected, or maintaining an older component)
+> - Efficiently proving and documenting AI component efficacy will be essential.
 > - AI-first does not mean using AI where there is no advantage
 
 ### Card: Broaden Innovation Days
@@ -73,7 +73,8 @@ Do not modify this section unless changing the visual design.
 
 | Name | Hex | Usage |
 |------|-----|-------|
-| Deep Purple | #210C33 | Primary background, darkest shade |
+| Black | #000000 | Page background |
+| Deep Purple | #210C33 | Nav backgrounds, tooltips |
 | Brand Purple | #30124B | Headers, nav backgrounds |
 | Mid Purple | #571E8D | Gradients, secondary elements |
 | Accent Purple | #9A58DA | Interactive elements, highlights |
@@ -104,8 +105,8 @@ Do not modify this section unless changing the visual design.
 
 ### Layout
 
-- **Page Background:** Fixed gradient from Deep Purple (0%) to Brand Purple (40%) to Mid Purple (100%), angle 160deg
-- **Ambient Overlay:** Two radial gradients - Teal at 30% 70% position, Accent Purple at 70% 30% position, both at low opacity
+- **Page Background:** Plain black (#000000)
+- **Ambient Overlay:** None
 - **Navigation Bar:** Fixed top, height 64px, background Deep Purple at 95% opacity with 20px blur backdrop
 - **Slide Padding:** 100px top, 60px sides, 60px bottom
 - **Slide Behavior:** Scroll snap mandatory on Y axis

@@ -7,6 +7,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
+      --black: #000000;
       --deep-purple: #210C33;
       --brand-purple: #30124B;
       --mid-purple: #571E8D;
@@ -34,23 +35,9 @@
 
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      background: linear-gradient(160deg, var(--deep-purple) 0%, var(--brand-purple) 40%, var(--mid-purple) 100%);
-      background-attachment: fixed;
+      background: var(--black);
       color: var(--white);
       min-height: 100vh;
-    }
-
-    body::before {
-      content: '';
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      background: radial-gradient(circle at 30% 70%, rgba(26, 226, 191, 0.08) 0%, transparent 50%),
-                  radial-gradient(circle at 70% 30%, rgba(154, 88, 218, 0.1) 0%, transparent 50%);
-      pointer-events: none;
-      z-index: 0;
     }
 
     section {
@@ -245,7 +232,6 @@
       margin-top: 6px;
     }
 
-    /* Blockquote / Text Box styling */
     .card .considerations {
       margin-top: 20px;
       padding: 20px 24px;
@@ -320,11 +306,11 @@
         </div>
         <div class="objective-card">
           <h3>Innovation-to-Customer Pipeline</h3>
-          <div class="description">Establish a clear path from private preview to mature, tested, GA products. Remove blockers that prevent validation and enable co-development of new capabilities with suitable clients.</div>
+          <div class="description">Establish a clear path from private preview to mature, tested, GA products. Remove blockers that prevent validation and enable co-development of new capabilities with suitable customers.</div>
           <div class="approach-label">Approach</div>
           <ul>
             <li>Create pipeline of manageable numbers of suitable customers for components in private and public preview</li>
-            <li>Suitable interaction with GTM teams on all preview stages</li>
+            <li>Suitable interaction with GTM teams for preview products</li>
           </ul>
         </div>
         <div class="objective-card">
@@ -349,7 +335,7 @@
     <div class="cards-grid">
       <div class="card">
         <h3>AI-First Product Design</h3>
-        <p>Make AI a default consideration in all new component design (i.e. embedded in our product, not only used in the build of it).</p>
+        <p>Make AI a default consideration in all new component design (i.e. AI embedded in our product, not only used in the build of it).</p>
         <ul>
           <li>Consider a full range of AI methods from generative AI to ML to graph intelligence</li>
           <li>Deliverables include AI Accelerators and Expert AI Co-Pilots</li>
@@ -357,9 +343,9 @@
         <div class="considerations">
           <span class="box-title">Considerations</span>
           <ul>
-            <li>Investors and clients increasingly expect responsible AI adoption as essential to remain competitive.</li>
-            <li>Some organisations will lag. We may need higher TCO options (e.g. manual config if Agent is rejected, or maintaining an older component)</li>
-            <li>Proving and documenting AI component efficacy will be essential</li>
+            <li>Investors and customers increasingly accept responsible AI adoption is essential to remain competitive.</li>
+            <li>Some organisations will lag, and we may have to continue to offer higher TCO options (e.g. manual editing of config if Agent is rejected, or maintaining an older component)</li>
+            <li>Efficiently proving and documenting AI component efficacy will be essential.</li>
             <li>AI-first does not mean using AI where there is no advantage</li>
           </ul>
         </div>
