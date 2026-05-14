@@ -95,7 +95,7 @@ Do not modify this section unless changing the visual design.
 - **Hero Title:** clamp(32px, 4vw, 48px), weight 800, letter-spacing -1px
 - **Section Title (h2):** clamp(28px, 3vw, 40px), weight 700, letter-spacing -0.5px
 - **Card Title (h3):** 18px, weight 700, color Teal
-- **Body Text:** 14px, weight 400, color white at 80% opacity
+- **Body Text:** 16px, weight 400, color white at 80% opacity
 - **Italic text (*text*):** Teal color, italic style
 - **Bold text (**text**):** Accent Purple color, weight 600
 - **Section Tag:** 11px, weight 700, uppercase, letter-spacing 2px, color Teal
@@ -117,6 +117,7 @@ Do not modify this section unless changing the visual design.
 
 - **Section Tag:** Teal text, Teal background at 15% opacity, 6px 14px padding, 4px border radius
 - **Header Alignment:** Left
+- **Header Margin:** 24px bottom
 - **Description:** 16px, white at 70% opacity, max-width 600px, left-aligned
 
 ---
@@ -136,7 +137,7 @@ Do not modify this section unless changing the visual design.
 ### Bullet Lists
 
 - **Bullet:** 8px circle, Teal fill
-- **Text:** 14px, white at 80% opacity
+- **Text:** 16px, white at 80% opacity
 - **Spacing:** 12px between items
 - **Bullet Position:** Flex start with 12px gap, bullet margin-top 6px
 
