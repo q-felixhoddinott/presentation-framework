@@ -10,28 +10,15 @@ __pycache__/
 # Jupyter
 .ipynb_checkpoints/
 
-# Large files
+# Large files (default excludes)
 *.csv
 *.parquet
 *.pkl
 *.h5
 *.pptx
-*.png
 
-# Exception: allow logo
-!output/q_lettermark.png
-
-# Python (not needed for this project)
-pyproject.toml
-uv.lock
-src/
-
-# Source/reference files (kept locally, not tracked)
-data/analytical-vision.md
-data/Q_Assist_Objective_Review.html
-data/branding-captures/
-output/Q_Assist_Objective_Review.html
-output/slide-5-preview.html
+# Reference materials (per-presentation, not tracked)
+*/reference/
 
 # OS
 .DS_Store
@@ -43,3 +30,15 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Local state
+.current-presentation
+
+# Python project files (not used)
+pyproject.toml
+uv.lock
+
+# Node (if used for tooling)
+node_modules/
+package-lock.json
+package.json

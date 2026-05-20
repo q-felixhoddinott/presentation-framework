@@ -1,0 +1,52 @@
+# PPTX Style Configuration
+# These values have been validated to work correctly with PowerPoint
+
+colors:
+  deep_purple: "210C33"
+  brand_purple: "30124B"
+  mid_purple: "571E8D"
+  accent_purple: "9A58DA"
+  teal: "1AE2BF"
+  white: "FFFFFF"
+  light_gray: "B8B7C2"
+  card_bg: "3D1F5A"
+
+fonts:
+  primary: "Arial Nova"
+  bullet: "Arial"
+
+# All sizes in points
+font_sizes:
+  section_tag: 11
+  title: 28
+  description: 15
+  card_title: 14
+  card_title_large: 16
+  card_description: 10
+  card_body: 12
+  subheading: 11
+  bullet: 10
+  bullet_large: 11
+  consideration: 10
+
+# All measurements in inches
+layout:
+  slide_margin_left: 0.45
+  slide_margin_top: 0.5
+  card_padding: 0.2
+  card_padding_large: 0.25
+  card_corner_radius: 0.05
+  card_corner_radius_small: 0.03
+  card_border_width: 1  # points
+
+  # Bullet hanging indent
+  bullet_margin: 0.2
+  bullet_spacing_pts: 3
+
+# Spacing in points
+spacing:
+  title_after: 6
+  description_after: 10
+  subheading_after: 4
+  bullet_before: 3
+  consideration_before: 2

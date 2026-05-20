@@ -1,4 +1,4 @@
-# Trial Presentation Slides
+# Vision Slides
 
 Source document for HTML presentation generation.
 See `shared/rendering-instructions.md` for rendering rules.
@@ -7,8 +7,8 @@ See `shared/rendering-instructions.md` for rendering rules.
 
 ## Metadata
 
-- **Title:** Trial Presentation
-- **Date:** April 2026
+- **Title:** Product Vision
+- **Date:** Q2 2026
 - **Version:** 1.0
 
 ---
@@ -18,83 +18,77 @@ See `shared/rendering-instructions.md` for rendering rules.
 | Slide ID | Nav Label |
 |----------|-----------|
 | intro | Introduction |
-| effective-presentations | Effective Presentations |
-| quantexa-visuals | Quantexa Visuals |
+| pillars | Strategic Pillars |
+| roadmap | Roadmap |
 
 ================================================================================
 ## SLIDE 1: intro
 ================================================================================
 
-- **Section Tag:** Introduction
-- **Title:** Trial Presentation
-- **Description:** A template presentation to get started
-- **Layout:** 2 columns
+- **Section Tag:** Overview
+- **Title:** Product Vision
+- **Description:** Our direction for the next year
 
 ### Context
 
-This is a trial presentation mainly to see if this approach works. There are a few general requirements.
+This slide introduces the vision and sets the stage for the strategic discussion.
 
-### Card: User Experience
-- It should be really nice to work with the md file as a user to manually edit a presentation
-- Re-rendering should be entirely automatic, earlier feedback should be well remembered
-- Automated generation of content in the markdown should also be easy
+### Card: Mission
+Our mission is to deliver exceptional value through innovation and execution.
 
-### Card: Great Presentations
-- The output needs to look great by default
-- It should be very easy to give feedback or make manual updates 
+- Clear objectives
+- Measurable outcomes
+- Customer focus
+
+### Card: Scope
+This vision covers the next 12 months of product development.
+
+- Core platform enhancements
+- New feature launches
+- Integration expansions
 
 ================================================================================
-## SLIDE 2: effective-presentations
+## SLIDE 2: pillars
 ================================================================================
 
-- **Section Tag:** Best Practices
-- **Title:** Keys to Effective Presentations
-- **Description:** Principles that make presentations memorable and impactful
+- **Section Tag:** Strategy
+- **Title:** Strategic Pillars
+- **Description:** Three pillars driving our roadmap
 - **Layout:** 3 columns
 
-### Context
-
-Great presentations balance clarity, engagement, and purpose. These principles apply whether presenting to executives, clients, or technical teams.
-
-### Card: Clear Structure
-- Lead with your key message upfront
-- Use the rule of three for memorable points
-- End with a clear call to action
-
-### Card: Visual Impact
-- One idea per slide keeps focus sharp
-- Use whitespace generously
-- Charts and visuals beat bullet points
-
-### Card: Audience Connection
-- Know your audience's priorities
-- Tell stories to make data memorable
-- Anticipate questions and objections
+| Pillar | Focus | Outcomes |
+|--------|-------|----------|
+| Innovation | Lead with new capabilities that differentiate us in the market | • 3 new features per quarter<br>• Patent applications<br>• Customer co-development |
+| Quality | Ensure reliability and performance at scale | • 99.9% uptime<br>• Sub-second response times<br>• Zero critical bugs |
+| Growth | Expand reach and adoption | • 50% YoY user growth<br>• New market segments<br>• Partner ecosystem |
 
 ================================================================================
-## SLIDE 3: quantexa-visuals
+## SLIDE 3: roadmap
 ================================================================================
 
-- **Section Tag:** Platform
-- **Title:** Quantexa Visual Identity
-- **Description:** Sample imagery from the Quantexa Decision Intelligence Platform
-- **Layout:** 2 columns
+- **Section Tag:** Execution
+- **Title:** Roadmap Overview
+- **Description:** Key milestones and deliverables
+- **Layout:** 1 column
 
-### Context
+### Card: Q1 - Foundation
+Establish core capabilities and infrastructure improvements.
 
-These images showcase Quantexa's platform capabilities and brand aesthetic, featuring data visualization, collaborative decision-making, and the unified platform architecture.
+- Platform stability enhancements
+- Developer experience improvements
+- Security hardening
 
-### Card: Platform Architecture
-![Quantexa Markitecture](https://a-us.storyblok.com/f/1012896/1928x729/1dbff45fb9/markitecture.svg)
+> **Considerations**
+> - Team capacity constraints in January
+> - Dependencies on external vendors
+> - Compliance requirements
 
-### Card: Data Visualization
-![Person viewing flowchart](https://a-us.storyblok.com/f/1012896/1920x1080/76072c94b2/man-computer-visualisation.jpg)
+### Card: Q2 - Launch
+Deliver flagship features and expand integrations.
 
-### Card: Collaborative Decisions
-![Decision augmentation](https://a-us.storyblok.com/f/1012896/1920x1080/4e8cbf4b94/decision-augmentation.jpeg)
-
-### Card: AI-Ready Data
-![Q on data](https://a-us.storyblok.com/f/1012896/480x788/eb6c044102/q-on-data.jpg)
+- Major feature release
+- API v2 general availability
+- Partner integrations
 
 ================================================================================
 ================================================================================
@@ -110,15 +104,15 @@ Do not modify this section unless changing the visual design.
 
 | Name | Hex | Usage |
 |------|-----|-------|
-| Deep Purple | #210C33 | Primary background, darkest shade |
+| Black | #000000 | — |
+| Deep Purple | #210C33 | Nav backgrounds, tooltips |
 | Brand Purple | #30124B | Headers, nav backgrounds |
 | Mid Purple | #571E8D | Gradients, secondary elements |
 | Accent Purple | #9A58DA | Interactive elements, highlights |
 | Light Purple | #C9A0F0 | Light accents |
-| Teal | #1AE2BF | Primary accent, CTAs, success states (status: green) |
+| Teal | #1AE2BF | Primary accent, CTAs, success states |
 | Teal Dark | #15B89C | Teal hover states |
-| Amber | #FFC000 | Warnings, attention (status: amber) |
-| Status Red | #E85A5A | Status indicator for early/planned items |
+| Amber | #FFC000 | Warnings, attention |
 | White | #FFFFFF | Text on dark backgrounds |
 | Off White | #F7F5FA | Alt backgrounds |
 | Light Gray | #E8E4ED | Borders, dividers |
@@ -131,7 +125,7 @@ Do not modify this section unless changing the visual design.
 - **Hero Title:** clamp(32px, 4vw, 48px), weight 800, letter-spacing -1px
 - **Section Title (h2):** clamp(28px, 3vw, 40px), weight 700, letter-spacing -0.5px
 - **Card Title (h3):** 18px, weight 700, color Teal
-- **Body Text:** 14px, weight 400, color white at 80% opacity
+- **Body Text:** 16px, weight 400, color white at 80% opacity
 - **Italic text (*text*):** Teal color, italic style
 - **Bold text (**text**):** Accent Purple color, weight 600
 - **Section Tag:** 11px, weight 700, uppercase, letter-spacing 2px, color Teal
@@ -141,9 +135,9 @@ Do not modify this section unless changing the visual design.
 
 ### Layout
 
-- **Page Background:** Fixed gradient from Deep Purple (0%) to Brand Purple (40%) to Mid Purple (100%), angle 160deg
-- **Ambient Overlay:** Two radial gradients - Teal at 30% 70% position, Accent Purple at 70% 30% position, both at low opacity
-- **Navigation Bar:** Fixed top, height 64px, background Deep Purple at 95% opacity with 20px blur backdrop
+- **Page Background:** Brand Purple (#30124B)
+- **Ambient Overlay:** Radial gradient from Mid Purple at 30% opacity
+- **Navigation Bar:** Fixed top, height 64px, background Brand Purple at 95% opacity with 20px blur backdrop
 - **Slide Padding:** 100px top, 60px sides, 60px bottom
 - **Slide Behavior:** Scroll snap mandatory on Y axis
 
@@ -152,19 +146,20 @@ Do not modify this section unless changing the visual design.
 ### Detail Slides
 
 - **Section Tag:** Teal text, Teal background at 15% opacity, 6px 14px padding, 4px border radius
-- **Header Alignment:** Center
-- **Description:** 16px, white at 70% opacity, max-width 600px, centered
+- **Header Alignment:** Left
+- **Header Margin:** 24px bottom
+- **Description:** 16px, white at 70% opacity, max-width 600px, left-aligned
 
 ---
 
 ### Cards
 
-- **Background:** White at 6% opacity
+- **Background:** Accent Purple at 15% opacity
 - **Border:** White at 10% opacity, 1px solid
 - **Border Radius:** 16px
 - **Padding:** 32px
 - **Hover Border:** Teal
-- **Hover Background:** White at 10% opacity
+- **Hover Background:** Accent Purple at 22% opacity
 - **Card Title:** Teal, 18px, weight 700, margin-bottom 16px
 
 ---
@@ -172,7 +167,7 @@ Do not modify this section unless changing the visual design.
 ### Bullet Lists
 
 - **Bullet:** 8px circle, Teal fill
-- **Text:** 14px, white at 80% opacity
+- **Text:** 16px, white at 80% opacity
 - **Spacing:** 12px between items
 - **Bullet Position:** Flex start with 12px gap, bullet margin-top 6px
 
@@ -189,20 +184,9 @@ Do not modify this section unless changing the visual design.
 
 ---
 
-### Benefits Cards
-
-- **Layout:** 3 column grid, 20px gap, max-width 1000px
-- **Card Padding:** 24px
-- **Border Radius:** 12px
-- **Title:** 14px, weight 700, Teal
-- **Description:** 13px, white at 70% opacity
-- **Alignment:** Center text
-
----
-
 ### Navigation
 
-- **Logo Mark:** 36px square, Teal-to-Purple gradient, 8px border radius, "Q" in white 800 weight
+- **Logo Mark:** 32px height, links to first slide
 - **Nav Title:** 16px, weight 600, white
 - **Nav Links:** 12px, weight 500, white at 70% opacity, 8px 12px padding
 - **Active/Hover:** White text, Purple background at 20% opacity
@@ -235,9 +219,8 @@ Do not modify this section unless changing the visual design.
 
 | Breakpoint | Changes |
 |------------|---------|
-| ≤ 900px | 2-col and 3-col grids become 1 column |
-| ≤ 768px | Slide padding reduces to 80px 24px 40px; Nav links hidden; Slide indicator hidden |
-| ≤ 600px | Benefits grid becomes 1 column |
+| <= 900px | 2-col and 3-col grids become 1 column |
+| <= 768px | Slide padding reduces to 80px 24px 40px; Nav links hidden; Slide indicator hidden |
 
 ---
 
@@ -248,7 +231,7 @@ Do not modify this section unless changing the visual design.
 - When a slide becomes visible:
   - Add `active` class to corresponding nav link (matches `href="#slide-id"`)
   - Add `active` class to corresponding slide indicator dot
-  - Show/hide home button based on whether current slide is first slide
+  - Show/hide home button based on whether current slide is first
 
 #### Navigation
 - All nav links and slide dots navigate via anchor links
